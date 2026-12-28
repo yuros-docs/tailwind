@@ -2,7 +2,7 @@
 date: 2026-12-27T09:00:00+07:00
 title: "Tailwind Base Styles dan Preflight"
 group: "Tailwind"
-sorts: 1
+sorts: 34
 terms: "programing"
 owner: Wafa Azizah
 description: "Penjelasan Preflight, reset CSS bawaan Tailwind CSS v2"
