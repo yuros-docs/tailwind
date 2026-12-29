@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Tailwind Width, Height, mix-max width dan height"
 group: "Tailwind"
 sorts: 26 
@@ -8,10 +8,10 @@ owner: Susilawati
 description: "Cara mengatur lebar, tinggi, serta batas min-max elemen menggunakan class utilitas Tailwind CSS"
 ---
 
-# General
+## General
 Tailwind CSS v2 menyediakan *utility classes* untuk mengatur ukuran elemen HTML langsung melalui atribut `class`. Materi ini membahas `Width`, `Height`, `Min-Width`, `Max-Width`, `Min-Height`, dan `Max-Height`. Masing-masing digunakan untuk menentukan ukuran atau batas ukuran elemen.
 
-## Width (Lebar)
+### Width (Lebar)
 Class dengan awalan `w-` digunakan untuk menentukan lebar elemen.
 - **Lebar tetap:** `w-24` menghasilkan `width: 6rem`, sedangkan `w-px` menghasilkan `width: 1px`.
 - **Lebar persentase:** `w-1/2` menghasilkan `width: 50%`, dan `w-full` menghasilkan `width: 100%`.
@@ -27,7 +27,7 @@ Class dengan awalan `w-` digunakan untuk menentukan lebar elemen.
 ```
 Dokumentasi Width juga menjelaskan *responsive width*. Misalnya, `w-full md:w-1/2` berarti lebar penuh pada layar kecil dan setengah lebar mulai breakpoint `md`.
 
-## Height (Tinggi)
+### Height (Tinggi)
 Class dengan awalan `h-` digunakan untuk menentukan tinggi elemen.
 - `h-24` berarti `height: 6rem`.
 - `h-auto` membuat tinggi dihitung otomatis oleh browser.
@@ -54,7 +54,7 @@ Class responsif juga dapat digunakan, seperti `h-24 md:h-48`, agar tinggi beruba
 ```
 Class `min-w-0` sering membantu elemen di dalam Flexbox agar dapat mengecil sesuai ruang yang tersedia.
 
-## Max-Width (Lebar Maksimum)
+### Max-Width (Lebar Maksimum)
 `max-w-` membatasi lebar terbesar elemen. Elemen tetap dapat lebih kecil dari batas tersebut.
 - `max-w-md` berarti `max-width: 28rem`.
 - `max-w-lg` berarti `max-width: 32rem`.
@@ -68,7 +68,7 @@ Class `min-w-0` sering membantu elemen di dalam Flexbox agar dapat mengecil sesu
 ```
 Elemen tersebut dapat memakai lebar ruang yang tersedia, tetapi tidak melebihi `28rem`.
 
-## Min-Height (Tinggi Minimum)
+### Min-Height (Tinggi Minimum)
 `min-h-` digunakan untuk menetapkan tinggi minimum.
 - `min-h-0` berarti `min-height: 0`.
 - `min-h-full` berarti `min-height: 100%`.
@@ -80,7 +80,7 @@ Elemen tersebut dapat memakai lebar ruang yang tersedia, tetapi tidak melebihi `
 ```
 Area utama setidaknya setinggi viewport, tetapi tetap bisa bertambah tinggi jika kontennya panjang.
 
-## Max-Height (Tinggi Maksimum)
+### Max-Height (Tinggi Maksimum)
 `max-h-` digunakan untuk membatasi tinggi terbesar elemen.
 - `max-h-64` berarti `max-height: 16rem`.
 - `max-h-full` berarti `max-height: 100%`.
@@ -92,7 +92,7 @@ Area utama setidaknya setinggi viewport, tetapi tetap bisa bertambah tinggi jika
 ```
 Jika kontennya melebihi batas tinggi, `overflow-y-auto` memungkinkan area tersebut digulir secara vertikal bila diperlukan.
 
-## Responsive dan Customizing
+### Responsive dan Customizing
 Pada Tailwind CSS v2, awalan breakpoint seperti `sm:`, `md:`, dan `lg:` digunakan untuk menerapkan ukuran pada lebar layar tertentu.
 
 ```html
@@ -100,7 +100,7 @@ Pada Tailwind CSS v2, awalan breakpoint seperti `sm:`, `md:`, dan `lg:` digunaka
 ```
 Pengembang juga dapat menyesuaikan skala ukuran melalui file `tailwind.config.js`, termasuk `theme.spacing`, `theme.width`, `theme.height`, `theme.minWidth`, `theme.maxWidth`, `theme.minHeight`, dan `theme.maxHeight`. Dokumentasi v2 juga membahas pengaturan *variants* serta cara menonaktifkan utility tertentu.
 
-# Attributes
+## Attributes
 | Class Tailwind CSS v2 | Properti CSS | Fungsi |
 |---|---|---|
 | `w-24` | `width: 6rem` | Menentukan lebar tetap. |
@@ -113,7 +113,7 @@ Pengembang juga dapat menyesuaikan skala ukuran melalui file `tailwind.config.js
 | `min-h-screen` | `min-height: 100vh` | Memberi tinggi minimum satu viewport. |
 | `max-h-64` | `max-height: 16rem` | Membatasi tinggi maksimum. |
 
-# Example
+## Example
 ### Code Snippet 1: Lebar Kartu Buku
 ```html
 <div class="w-64 bg-gray-100 p-4">Kartu Buku</div>
@@ -148,33 +148,33 @@ Pengembang juga dapat menyesuaikan skala ukuran melalui file `tailwind.config.js
 ```
 **Penjelasan:** Lebar penuh digunakan pada layar kecil, lalu setengah pada breakpoint `md` ke atas, dengan batas maksimum `32rem`.
 
-# Security and Privacy
+## Security and Privacy
 Utility ukuran Tailwind CSS mengatur tampilan, bukan keamanan data. Elemen yang disembunyikan atau diperkecil dengan CSS tetap dapat diakses melalui kode halaman. Karena itu, data pribadi anggota dan kontrol akses harus dilindungi di sisi aplikasi atau server, bukan hanya melalui tampilan.
 
-# Technical Summary
+## Technical Summary
 Class `w-` dan `h-` mengatur ukuran elemen. Class `min-w-`, `max-w-`, `min-h-`, dan `max-h-` membatasi ukurannya. Awalan breakpoint seperti `md:` memungkinkan ukuran berubah sesuai lebar layar.
 
-# Specifications
+## Spesifications
 - Nilai `rem` bergantung pada ukuran font akar dokumen.
 - `w-screen` menggunakan `100vw`, sedangkan `h-screen` menggunakan `100vh`.
 - Nilai persentase pada tinggi membutuhkan konteks tinggi induk yang sesuai.
 - Skala dan breakpoint dapat diubah dalam konfigurasi Tailwind CSS v2.
 
-# Compatibility
+## Compatibility
 | Teknologi | Keterangan |
 |---|---|
 | HTML | Utility class dipasang melalui atribut `class` pada elemen HTML. |
 | CSS | Class Tailwind menghasilkan properti CSS seperti `width`, `height`, dan `max-width`.
 
-# Reference
-Tailwind Labs. (n.d.). *Height*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/height
+## Reference
+Tailwind Labs. (n.d.). *Height*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/height
 
-Tailwind Labs. (n.d.). *Max-height*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/max-height
+Tailwind Labs. (n.d.). *Max-height*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/max-height
 
-Tailwind Labs. (n.d.). *Max-width*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/max-width
+Tailwind Labs. (n.d.). *Max-width*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/max-width
 
-Tailwind Labs. (n.d.). *Min-height*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-height
+Tailwind Labs. (n.d.). *Min-height*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-height
 
-Tailwind Labs. (n.d.). *Min-width*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-width
+Tailwind Labs. (n.d.). *Min-width*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-width
 
 Tailwind Labs. (n.d.). *Width*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/width
