@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: "breakpoint dan spacing pada kustomisasi"
 group: TailwindCSS
 sorts: 1
-terms: "programming"
+terms: "framework"
 owner: Naura Tsabita
 description: "dokumentasi bahasa pemrograman paada tailwind bagian  breakpoint dan spacing"
 ---
