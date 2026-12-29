@@ -3,7 +3,7 @@ date: 2026-12-28 03:17:00 +0700
 title: tailwind-css-extracting-components
 group: tailwind
 sorts: 19
-terms: programming
+terms: framework
 owner: Anggita Nur Azzahra
 description: Dokumentasi cara menghindari pengulangan class di Tailwind CSS v2 dengan membuat komponen
 ---
