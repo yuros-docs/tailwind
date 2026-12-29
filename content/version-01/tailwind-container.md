@@ -2,8 +2,8 @@
 date: 2026-12-28T20:38:00+07:00
 title: "Container"
 group: "Tailwind"
-sorts: 1
-terms: "programming"
+sorts: 19
+terms: "framework"
 owner: Alisa Andini Berliana Fitri
 description: "Documentation about the Container utility in Tailwind CSS"
 ---
@@ -97,7 +97,7 @@ module.exports = {
 
 ## Compability
 
-HTML : CSS diterapkan pada elemen link `<a>`
+- HTML : CSS diterapkan pada elemen link `<a>`
 
 ## Reference
 Container - tailwind CSS. (2025). Tailwindcss.Com. https://v2.tailwindcss.com/docs/container
