@@ -1,6 +1,6 @@
 ---
 date: 2026-12-28 11:00:00 +0700
-title: Tailwind CSS: Adding Base Styles
+title: Tailwind CSS Adding Base Styles
 group: Tailwind CSS
 sorts: 12
 terms: programing
