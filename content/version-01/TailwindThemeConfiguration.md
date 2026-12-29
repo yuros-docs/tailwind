@@ -1,19 +1,19 @@
 ---
-date: 2026-12-29 04:05:00 +0700
-title: Theme pada kustomisasi
-group: TailwindCSS
+date: 2026-12-29T09:00:00+07:00
+title: "Theme configuration pada kustomisasi"
+group: "TailwindCSS"
 sorts: 1
-terms: programming
+terms: "programming"
 owner: Naura Tsabita
-description: menjelaskan Tema konfigurasi pada tailwind
+description: "menjelaskan Theme configuration pada tailwind"
 ---
 
-# General
+## General
 Theme Configuration merupakan bagian dari Tailwind CSS yang digunakan untuk mengatur tampilan dan desain sebuah website. Pengaturannya dilakukan melalui file tailwind.config.js. Di dalam bagian theme, pengembang dapat menentukan warna, jenis dan ukuran tulisan, ukuran jarak, batas responsif (breakpoints), bentuk sudut, serta pengaturan tampilan lainnya.
 
 Tailwind CSS sebenarnya sudah menyediakan pengaturan tema bawaan (default theme), sehingga tidak harus membuat semuanya dari awal. Namun, pengaturan tersebut bisa diubah atau ditambahkan sesuai kebutuhan website. Misalnya, jika warna bawaan dirasa kurang cocok, warna tersebut dapat diganti dengan warna pilihan sendiri.
 
-# Attribute
+## Attribute
 1. **screens**	Mengatur ukuran layar yang digunakan sebagai batas perubahan tampilan website agar responsif.
 2. **colors**	Menentukan kumpulan warna yang dapat digunakan pada teks, latar belakang, dan garis tepi.
 3. **spacing**	Mengatur ukuran jarak dan ukuran elemen, seperti padding, margin, width, dan height.
@@ -25,8 +25,9 @@ Tailwind CSS sebenarnya sudah menyediakan pengaturan tema bawaan (default theme)
 9. **opacity**	Mengatur tingkat transparansi suatu elemen.
 10. **animation**	Menentukan pengaturan animasi yang digunakan pada elemen.
 
-# Contoh
-## Mengatur warna website
+## Example
+
+### code snipet 1
 ```
 // tailwind.config.js
 module.exports = {
@@ -41,7 +42,7 @@ module.exports = {
 }
 ```
 
-## Mengatur ukuran layar
+### code snipet 2
 ```
 // tailwind.config.js
 module.exports = {
@@ -56,7 +57,7 @@ module.exports = {
 }
 ```
 
-## Menambahkan ukuran jarak
+###  code snipet 3
 ```
 // tailwind.config.js
 module.exports = {
@@ -71,7 +72,7 @@ module.exports = {
 }
 ```
 
-## Mengatur jenis dan ukuran tulisan
+### code snipet 4
 ```
 // tailwind.config.js
 module.exports = {
@@ -90,7 +91,7 @@ module.exports = {
 }
 ```
 
-## Menambahkan ukuran sudut
+### code snipet 5
 ```
 // tailwind.config.js
 module.exports = {
@@ -106,15 +107,22 @@ module.exports = {
 }
 ```
 
-# Keamanan dan privasi
+## Security and Privacy
+
 tema konfigurasi pada dasarnya hanya digunakan untuk mengatur tampilan website, seperti warna, ukuran tulisan, jarak, dan bentuk elemen. Pengaturan ini tidak secara langsung mengelola data pribadi pengguna maupun sistem keamanan website.
 
-# Ringkasan teknis 
+## Technical Summary
+
 - `theme` digunakan ketika ingin mengganti pengaturan bawaan Tailwind CSS. Jika suatu properti diubah secara langsung, nilai bawaan untuk properti tersebut akan digantikan.
 - `theme.extend` digunakan ketika ingin menambahkan pengaturan baru tanpa menghilangkan nilai bawaan yang sudah tersedia.
 
-# Kompatibilitas
+## Spesifications
+
+Pengaturan tema pada Tailwind CSS dapat disesuaikan dengan kebutuhan proyek. Pengaturan ini mencakup warna, jenis dan ukuran huruf, jarak, ukuran tampilan, serta batas responsif. Jika diperlukan, pengguna juga dapat menambahkan atau mengubah pengaturan tema bawaan melalui file tailwind.config.js
+
+## Compability
+
 tema konfigurasi menggunakan file tailwind.config.js dan sesuai dengan struktur Tailwind CSS V2. Konfigurasi ini dapat digunakan untuk mengatur warna, ukuran tulisan, jarak, dan tampilan responsif. Jika digunakan pada versi Tailwind yang lebih baru, perlu menyesuaikan kembali aturan konfigurasinya.
 
-# Refrensi
+## Reference
 Tailwind Labs. (n.d.). *Theme configuration*. Tailwind CSS. https://v2.tailwindcss.com/docs/theme
