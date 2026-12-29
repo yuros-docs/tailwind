@@ -177,4 +177,4 @@ Tailwind Labs. (n.d.). *Min-height*. Retrieved December 28,2026, from Tailwind C
 
 Tailwind Labs. (n.d.). *Min-width*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-width
 
-Tailwind Labs. (n.d.). *Width*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/width
+Tailwind Labs. (n.d.). *Width*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/width
