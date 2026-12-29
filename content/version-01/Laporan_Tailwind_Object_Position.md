@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: Tailwind, Object Positions
 group: Tailwind
 sorts: 27
@@ -23,46 +23,47 @@ Kelas :
 ### object-bottom-left : Objek berada di bagian bawah sebelah kiri.
 ### object-bottom : Objek berada di bagian bawah.
 ### object-bottom-right : Objek berada di bagian bawah sebelah kanan
-### object-(<custom-property>) : Untuk menambahkan fungsi secara otomatis.
-### object-[<value>] : Untuk mengatur posisi objek berdasarkan nilai yang sepenuhnya kustom.
 
 ## Example
-Contain of example of code
 
-###  code snipet 1
+###  Code Snipet 1
 Untuk meletakkan objek di bagian atas sebelah kiri :
-- <imgclass="size-24 object-top-left ..." src="/img/mountains.jpg" />
+- ``` <imgclass="size-24 object-top-left ..." src="/img/mountains.jpg" /> ```
 
-###  code snipet 2
+###  Code Snipet 2
 Untuk meletakkan objek di bagian atas :
-- <imgclass="size-24 object-top ..." src="/img/mountains.jpg" />
+- ``` <imgclass="size-24 object-top ..." src="/img/mountains.jpg" /> ```
 
-###  code snipet 3
+###  Code Snipet 3
 Untuk meletakkan objek di bagian atas sebelah kanan :
-- <imgclass="size-24 object-top-right ..." src="/img/mountains.jpg" />
+- ``` <imgclass="size-24 object-top-right ..." src="/img/mountains.jpg" /> ```
 
-###  code snipet 4
+###  Code Snipet 4
 Untuk meletakkan objek di bagian kiri :
-- <imgclass="size-24 object-left ..." src="/img/mountains.jpg" />
-
-###  code snipet 5
+- ``` <imgclass="size-24 object-left ..." src="/img/mountains.jpg" /> ```
+ 
+###  Code Snipet 5
 Untuk meletakkan objek di bagian tengah :
-- <imgclass="size-24 object-center ..." src="/img/mountains.jpg" />
+- ``` <imgclass="size-24 object-center ..." src="/img/mountains.jpg" /> ```
+
+## Security and Privacy 
+- Pembatasan input kelas melalui allowlist statis: Petakan nilai dari database ke daftar kelas statis yang sudah ditentukan agar penyerang tidak dapat menyisipkan properti CSS berbahaya.
 
 ## Technical Summary
-Contain of information about tecnical things
+- object-(<custom-property>) : Untuk menambahkan fungsi secara otomatis.
+- object-[<value>] : Untuk mengatur posisi objek berdasarkan nilai yang sepenuhnya kustom.
 
 ## Spesification 
-Contain of information about technology spesification
 - Modul Gambar CSS Level 3
   
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
-- Chrome / Chromium. Chrome 32+. Dukungan penuh.
-- Firefox. Firefox 36+. Dukungan penuh
-- Safari. Safari 10+. Dukungan penuh
+| Versi | Dukungan | Keterangan |
+| ----------- | ----------- | ----------- |
+|Chrome Versi 32+ | Didukung  | Object_Position didukung sejak versi tersebut |
+| Firefox Versi 36+ | Didukung | Object_Position didukung sejak versi tersebut
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-- Tailwind CSS - Object Position : https://tailwindcss.com/docs/object-position
-- Can I Use - CSS object-position : https://caniuse.com/mdn-css_properties_object-position
+- Tailwind. (n.d.). CSS_Object_Position. Retrieved December 29,2026, from https://tailwindcss.com/docs/object-position
+- CanIUse. (n.d.).  CSS_Object_Position. Retrieved December 29,2026, from https://caniuse.com/mdn-css_properties_object-position
+- Cheatsheetseries_owasp. (n.d.). Retrieved December 29,2026,from https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
+- w3.(2023). Images Module Level 3 from https://www.w3.org/TR/css-images-3/
