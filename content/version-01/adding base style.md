@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 11:00:00 +0700
+date: 2026-12-28T11:00:00+0700
 title: Tailwind CSS Adding Base Styles
 group: Tailwind CSS
 sorts: 12
@@ -140,8 +140,15 @@ Adding base styles tidak memiliki ringkasan teknis khusus.
 ## Spesifications
 Adding base styles tidak memiliki spesifikasi teknis khusus.
 
-## Compability
-Tailwind CSS versi 2 dapat digunakan pada proyek web yang menggunakan HTML dan CSS, serta mendukung browser modern, tetapi tidak mendukung Internet Explorer 11. Pada Tailwind CSS versi 4, cara penulisannya sudah berbeda, misalnya directive `@tailwind` diganti dengan `@import "tailwindcss"`. Oleh karena itu, kode perlu disesuaikan jika digunakan pada versi tersebut.
+## Compatibility
+| Aspek | Tailwind CSS v2 | Tailwind CSS v4 |
+|---|---|---|
+| Jenis proyek | Web berbasis HTML dan CSS | Web berbasis HTML dan CSS |
+| Browser | Browser modern | Browser modern (Safari 16.4+, Chrome 111+, Firefox 128+) |
+| Internet Explorer 11 | Tidak didukung | Tidak didukung |
+| Cara memuat | `@tailwind base;`, `@tailwind components;`, `@tailwind utilities;` | `@import "tailwindcss";` |
+
+Kode untuk v2 perlu disesuaikan jika digunakan di v4
 
 ## Reference
 Tailwind CSS. (n.d.). *Adding base styles* (Version 2). https://v2.tailwindcss.com/docs/adding-base-styles
