@@ -140,7 +140,7 @@ Adding base styles tidak memiliki ringkasan teknis khusus.
 ## Spesifications
 Adding base styles tidak memiliki spesifikasi teknis khusus.
 
-## Compatibility
+## Compability
 | Aspek | Tailwind CSS v2 | Tailwind CSS v4 |
 |---|---|---|
 | Jenis proyek | Web berbasis HTML dan CSS | Web berbasis HTML dan CSS |
