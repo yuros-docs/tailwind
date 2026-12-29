@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "title"
-group: ""
-sorts: 1
-terms: "programing"
-owner: your name
-description: "content description"
+date: 2026-12-29
+title: TAILWIND - Konsep utility first
+group: 3
+sorts: 3
+terms: "Konsep utility first"
+owner: SITI NUR HANIFAH
+description: "DOKUMENTASI PENGGUNAAN TAILWIND"
 ---
 
 ## General
