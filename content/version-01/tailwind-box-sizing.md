@@ -88,7 +88,10 @@ Mengubah box sizing saat kursor diarahkan
 ---
 
 ## Compability
-- HTML : CSS diterapkan pada elemen link `<a>`
+
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 Box sizing - tailwind CSS. (2025). Tailwindcss.Com. https://v2.tailwindcss.com/docs/box-sizing
