@@ -56,4 +56,4 @@ Contoh Kode untuk menampilkan konten elemen pada ukuran aslinya dengan mengabaik
 ## Reference
 list of reference for documentation compilation, Use APA Style of citation
 - Tailwind. (n.d.). CSS_Object Fit. Retrieved December 29,2026, from https://tailwindcss.com/docs/object-fit 
-- MDN Web Docs. (n.d.). CSS_Object-Fit. Retrieved December 29,2026, from https://developer.mozilla.org/ru/docs/Web/CSS/Reference/Properties/object-fit
+- MDN Web Docs. (2026). CSS_Object-Fit. Retrieved December 29,2026, from https://developer.mozilla.org/ru/docs/Web/CSS/Reference/Properties/object-fit
