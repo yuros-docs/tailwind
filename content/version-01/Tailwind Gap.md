@@ -1,8 +1,8 @@
 ---
-date: 2026-12-24 09:00:00 +0700
+date: 2026-12-29T09:00:00 +0700
 title: Tailwind Gap
 group: Tailwind
-sort: 1
+sorts: 54
 terms: Programming
 owner: Arleska Nur Aprily
 description: Utility Tailwind CSS v2 untuk mengatur jarak antar item pada grid dan flexbox.
@@ -104,14 +104,14 @@ Secara bawaan hanya varian responsif yang dibuat. Varian lain, seperti `hover`, 
 ## Technical Summary 
 Class `gap` diterjemahkan menjadi properti CSS `gap`, `column-gap`, atau `row-gap`. Jarak hanya muncul di antara item, bukan di tepi luar wadah. Wadahnya harus memakai `grid` atau `flex`.
 
-## Specifications
+## Spesifications
 | Aspek | Keterangan |
 |---|---|
 | Framework | Tailwind CSS v2 |
 | Properti dasar | `gap`, `row-gap`, `column-gap` |
 | Konfigurasi | `tailwind.config.js |
 
-## Compatibility
+## Compability
 | Teknologi | Dukungan | Keterangan |
 |---|---|---|
 | Gird pada browser modern | Ya | Didukung luas |
