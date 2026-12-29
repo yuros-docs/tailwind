@@ -1,57 +1,37 @@
 ---
-date: 2026-12-29 
-title: breakpoint dan spacing pada kustomisasi
+date: 2026-12-29T09:00:00+07:00
+title: "breakpoint dan spacing pada kustomisasi"
 group: TailwindCSS
 sorts: 1
-terms: programming
+terms: "programming"
 owner: Naura Tsabita
-description: dokumentasi bahasa pemrograman paada tailwind bagian  breakpoint dan spacing 
+description: "dokumentasi bahasa pemrograman paada tailwind bagian  breakpoint dan spacing"
 ---
 
-# General
-## Definisi
-Breakpoints merupakan fitur dalam Tailwind CSS yang digunakan untuk mengatur tampilan website agar bisa menyesuaikan ukuran layar perangkat. Dengan adanya breakpoints, tampilan website dapat dibuat berbeda ketika dibuka melalui handphone, tablet, laptop, maupun komputer. Pengaturan ini membantu agar isi website tetap terlihat rapi dan nyaman digunakan pada berbagai ukuran layar.
+## General
+Breakpoints pada Tailwind CSS berfungsi untuk mengatur tampilan website agar dapat menyesuaikan ukuran layar perangkat, seperti HP, tablet, dan komputer. Pengaturan ini terdapat pada bagian screens di file tailwind.config.js. Ukuran breakpoint yang digunakan juga bisa diubah atau ditambahkan sesuai kebutuhan.
 
-Dalam Tailwind CSS, breakpoints diatur melalui bagian theme.screens pada file tailwind.config.js. Setiap breakpoint memiliki nama dan ukuran layar tertentu. Secara default, Tailwind CSS menyediakan lima ukuran breakpoint, yaitu sm, md, lg, xl, dan 2xl.
+Sementara itu, Customizing Spacing digunakan untuk mengatur jarak dan ukuran pada elemen website, seperti margin, padding, lebar, dan tinggi. Pengaturannya terdapat pada bagian spacing di file tailwind.config.js. Fitur ini memungkinkan penggunaan ukuran bawaan Tailwind CSS maupun penambahan ukuran baru sesuai kebutuhan desain website.
 
-## Definisi spacing
-Customizing Spacing merupakan fitur pada Tailwind CSS yang digunakan untuk mengatur ukuran jarak dalam sebuah website. Pengaturan ini membantu menentukan seberapa jauh jarak antara satu elemen dengan elemen lainnya, termasuk jarak di bagian dalam maupun luar suatu elemen.
+## Attribute
+1. **screens**: Digunakan untuk menentukan ukuran layar yang menjadi batas perubahan tampilan.
+2. **theme**: Bagian konfigurasi untuk mengatur breakpoint dan spacing.
+3. **extend**: Digunakan untuk menambahkan ukuran baru tanpa menghapus pengaturan bawaan.
+4. **spacing**: Digunakan untuk mengatur nilai jarak dan ukuran elemen.
+5. **min-width**: Menentukan batas minimal ukuran layar.
+6. **max-width**: Menentukan batas maksimal ukuran layar.
 
+## Example
 
-# Attribute
-1. **theme.screens**	Digunakan untuk menentukan breakpoint atau batas ukuran layar yang akan digunakan dalam website.
-2. **sm** Mengatur tampilan ketika lebar layar minimal 640px.
-3. **md**	Mengatur tampilan ketika lebar layar minimal 768px.
-4. **lg**	Mengatur tampilan ketika lebar layar minimal 1024px.
-5. **xl**	Mengatur tampilan ketika lebar layar minimal 1280px.
-6. **2xl**	Mengatur tampilan ketika lebar layar minimal 1536px.
-7. **extend.screens**	Digunakan untuk menambahkan breakpoint baru tanpa menghapus pengaturan bawaan.
-8. **min**	Menentukan batas minimal ukuran layar.
-9. **max**	Menentukan batas maksimal ukuran layar.
-10. **raw**	Digunakan untuk membuat media query dengan kondisi tertentu, misalnya orientasi layar atau tampilan cetak.
-11. **theme.spacing** Digunakan untuk mengatur ulang ukuran spacing bawaan Tailwind CSS sesuai kebutuhan.
-12. **theme.extend.spacing**	Digunakan untuk menambahkan ukuran spacing baru tanpa menghapus ukuran bawaan.
-
-# Contoh
-## Mengatur breakpoint bawaan
+### code snipet 1
 ```
-// tailwind.config.js
-module.exports = {
-  theme: {
-    screens: {
-      'sm': '640px',
-      'md': '768px',
-      'lg': '1024px',
-      'xl': '1280px',
-      '2xl': '1536px',
-    }
-  }
-}
+<div class="text-center md:text-left">
+  Hello World
+</div>
 ```
 
-## Menggunakan nama perangkat sebagai breakpoint
+### code sinpet 2
 ```
-// tailwind.config.js
 module.exports = {
   theme: {
     screens: {
@@ -63,65 +43,59 @@ module.exports = {
 }
 ```
 
-## Menambahkan breakpoint baru
+### code snipet 3
 ```
-// tailwind.config.js
 module.exports = {
   theme: {
-    extend: {
-      screens: {
-        '3xl': '1600px',
-      },
-    },
-  },
-}
-```
-
-## Menggunakan max-width breakpoint
-```
-// tailwind.config.js
-module.exports = {
-  theme: {
-    screens: {
-      '2xl': {'max': '1535px'},
-      'xl': {'max': '1279px'},
-      'lg': {'max': '1023px'},
-      'md': {'max': '767px'},
-      'sm': {'max': '639px'},
+    spacing: {
+      '1': '8px',
+      '2': '12px',
+      '3': '16px',
     }
   }
 }
 ```
 
-## Mengatur tampilan khusus untuk print
+### code snipet 4
 ```
-// tailwind.config.js
 module.exports = {
   theme: {
     extend: {
-      screens: {
-        'print': {'raw': 'print'},
+      spacing: {
+        '13': '3.25rem',
+        '15': '3.75rem',
       }
     }
   }
 }
 ```
 
-# Keamanan dan privasi
-Breakpoints dan spacing pada Tailwind CSS digunakan untuk mengatur tampilan website berdasarkan ukuran layar, bukan untuk mengelola keamanan atau melindungi data pengguna. Oleh karena itu, fitur ini tidak secara langsung menyediakan perlindungan terhadap informasi pribadi maupun serangan pada website.
+### code snipet 5
+```
+<div class="p-4 m-6 w-32 h-20">
+  Content
+</div>
+```
 
-Penggunaan breakpoints juga tidak boleh dijadikan cara untuk menyembunyikan informasi penting yang seharusnya dilindungi.
+### Security and Privacy
 
-# ringkasan teknis 
-Pengaturan breakpoints perlu diperhatikan karena setiap ukuran layar memiliki aturan yang berbeda. Jika menggunakan min-width, ukuran breakpoint harus disusun dari yang terkecil hingga terbesar. Sebaliknya, jika menggunakan max-width, urutannya perlu disusun dari yang terbesar hingga terkecil.
+Breakpoints dan Customizing Spacing tidak mengatur keamanan atau penyimpanan data pengguna secara langsung. Keduanya lebih berfokus pada pengaturan tampilan dan ukuran elemen website.
 
-Selain itu, penggunaan extend memiliki ketentuan tersendiri. Fitur ini cocok untuk menambahkan breakpoint baru dengan ukuran lebih besar.
+## Technical Summary
 
-lalu pada Customizing Spacing perlu memperhatikan perbedaan antara theme.spacing dan theme.extend.spacing. Keduanya memiliki fungsi yang berbeda. theme.spacing digunakan untuk mengganti seluruh skala spacing bawaan, sedangkan theme.extend.spacing hanya menambahkan ukuran baru tanpa menghilangkan ukuran yang sudah tersedia.
+Breakpoints bekerja menggunakan media query CSS untuk menyesuaikan tampilan berdasarkan ukuran layar. Pengaturannya dilakukan melalui theme.screens. Sementara itu, Customizing Spacing menggunakan theme.spacing untuk mengatur nilai jarak dan ukuran yang dapat diterapkan pada berbagai utility Tailwind CSS.
 
-# Kompatibilitas
-Breakpoints pada Tailwind CSS v2 bekerja dengan memanfaatkan CSS Media Queries. Fitur ini dapat digunakan pada browser yang mendukung media queries CSS.
+## Specifications
 
-# Refrensi
+pada kedua halaman dokumentasi tersebut tidak membahas spesifikasi teknis khusus dari suatu produk atau sistem yang dibangun
+
+## Compability
+
+- HTML: Digunakan untuk menerapkan class Tailwind CSS pada elemen website.
+- CSS: Digunakan untuk mengatur tampilan, ukuran, dan jarak elemen.
+- JavaScript: Digunakan untuk mengatur konfigurasi breakpoint dan spacing.
+- PostCSS: Digunakan untuk memproses kode Tailwind CSS menjadi CSS.
+
+## Reference
 - Tailwind CSS. (n.d.). *Breakpoints*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/breakpoints
 - Tailwind CSS. (n.d.). *Customizing spacing*. https://v2.tailwindcss.com/docs/customizing-spacing
