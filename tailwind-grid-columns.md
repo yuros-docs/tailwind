@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Mengatur jumlah kolom grid dan lebar elemen dengan Tailwind v2"
 ---
 
 ## General
@@ -93,12 +93,12 @@ module.exports = {
 
 ## Compability
 
-- Browser modern, mendukung CSS Grid
-- Internet Explorer 11, tidak didukung Tailwind v2
-- Tailwind versi lebih baru, cara konfigurasinya bisa beda
+| Teknologi | Keterangan |
+|-----------|------------|
+| Browser modern | mendukung CSS Grid |
+| Internet Explorer 11 | tidak didukung Tailwind v2 |
+| Tailwind versi lebih baru | cara konfigurasinya bisa beda |
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1: Tailwind CSS. (n.d.-a). Grid column start / end (Version 2). https://v2.tailwindcss.com/docs/grid-column
 - ref 2: Tailwind CSS. (n.d.-b). Grid template columns (Version 2). https://v2.tailwindcss.com/docs/grid-template-columns
