@@ -2,7 +2,7 @@
 date: 2026-12-29T09:00:00+07:00
 title: "Theme configuration pada kustomisasi"
 group: "TailwindCSS"
-sorts: 1
+sorts: 18
 terms: "programming"
 owner: Naura Tsabita
 description: "menjelaskan Theme configuration pada tailwind"
