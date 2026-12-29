@@ -1,10 +1,11 @@
 ---
-title: Box Sizing
-group: Tailwind
+date: 2026-12-28T20:38:00+07:00
+title: "Box Sizing"
+group: "Tailwind"
 sorts: 2
-terms: programming
+terms: "programming"
 owner: Alisa Andini Berliana Fitri
-description: Documentation about box-sizing utilities in Tailwind CSS
+description: "Documentation about box-sizing utilities in Tailwind CSS"
 ---
 
 # General
