@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27
+date: 2026-12-24 14:00:00 +0700
 title: "Tailwind (Top,Right,Bottom, dan Left)"
 group: "Tailwind"
-sorts: 1
-terms: "programing"
+sorts: 31
+terms: "framework"
 owner: Shanaya Maudy Ayunda
 description: "Mengatur posisi elemen menggunakan utility Tailwind CSS"
 ---
