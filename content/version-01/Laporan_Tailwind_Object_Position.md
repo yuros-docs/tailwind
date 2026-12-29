@@ -50,8 +50,8 @@ Untuk meletakkan objek di bagian tengah :
 - Pembatasan input kelas melalui allowlist statis: Petakan nilai dari database ke daftar kelas statis yang sudah ditentukan agar penyerang tidak dapat menyisipkan properti CSS berbahaya.
 
 ## Technical Summary
-- object-(<custom-property>) : Untuk menambahkan fungsi secara otomatis.
-- object-[<value>] : Untuk mengatur posisi objek berdasarkan nilai yang sepenuhnya kustom.
+- object-(custom-property) : Untuk menambahkan fungsi secara otomatis.
+- object-(value) : Untuk mengatur posisi objek berdasarkan nilai yang sepenuhnya kustom.
 
 ## Spesification 
 - Modul Gambar CSS Level 3
