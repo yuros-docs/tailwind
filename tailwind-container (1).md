@@ -1,10 +1,11 @@
 ---
-title: Container
-group: Tailwind
+date: 2026-12-28T20:38:00+07:00
+title: "Container"
+group: "Tailwind"
 sorts: 1
-terms: programming
+terms: "programming"
 owner: Alisa Andini Berliana Fitri
-description: Documentation about the Container utility in Tailwind CSS
+description: "Documentation about the Container utility in Tailwind CSS"
 ---
 
 ## General
