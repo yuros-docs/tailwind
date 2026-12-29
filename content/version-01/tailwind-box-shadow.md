@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27T09:00:00+07:00
-title: "Tailwind Box Shadow"
-group: "Tailwind"
+title: "tailwind box shadow"
+group: "tailwind"
 sorts: 1
 terms: "programming"
 owner: Laras Kinanthi Annanto
-description: "Mengatur bayangan kotak elemen dengan Tailwind CSS"
+description: "mengatur bayangan kotak elemen dengan Tailwind CSS"
 ---
 
 ## General
