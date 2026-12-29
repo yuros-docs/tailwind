@@ -41,9 +41,10 @@ Contoh Kode untuk menampilkan konten elemen pada ukuran aslinya dengan mengabaik
 - ``` <imgclass="h-48 w-96 object-none ..." src="/img/lakes.jpg" /> ```
 
 ## Security and Privacy 
+Uncropped Image Data Leak: Utilitas object-cover dan object-none hanya memotong tampilan gambar secara visual di dalam viewport kontainer. File gambar utuh tetap diunduh ke browser klien. Siapa pun yang membuka DevTools atau mengunduh langsung URL gambar tersebut dapat melihat area luar yang tersembunyi (misalnya nomor identitas, latar belakang ruangan pribadi, atau informasi rahasia di tepi foto).
 
 ## Technical Summary
-
+-
 ## Spesifications
 - Modul Gambar CSS Level 3
   
@@ -55,5 +56,5 @@ Contoh Kode untuk menampilkan konten elemen pada ukuran aslinya dengan mengabaik
   
 ## Reference
 list of reference for documentation compilation, Use APA Style of citation
-- Tailwind. (n.d.). CSS_Object Fit. Retrieved December 29,2026, from https://tailwindcss.com/docs/object-fit 
-- MDN Web Docs. (2026). CSS_Object-Fit. Retrieved December 29,2026, from https://developer.mozilla.org/ru/docs/Web/CSS/Reference/Properties/object-fit
+- Tailwind. (2026). CSS_Object Fit. https://tailwindcss.com/docs/object-fit 
+- MDN Web Docs. (2026). CSS_Object-Fit. https://developer.mozilla.org/ru/docs/Web/CSS/Reference/Properties/object-fit
