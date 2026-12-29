@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "Tailwind Opacity"
-group: ""
+group: "Tailwind"
 sorts: 2
 terms: "programing"
 owner: Laras Kinanthi Annanto
