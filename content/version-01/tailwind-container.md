@@ -97,7 +97,9 @@ module.exports = {
 
 ## Compability
 
-- HTML : CSS diterapkan pada elemen link `<a>`
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| HTML | CSS diterapkan pada elemen link `<a>` |
 
 ## Reference
 Container - tailwind CSS. (2025). Tailwindcss.Com. https://v2.tailwindcss.com/docs/container
