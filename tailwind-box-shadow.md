@@ -1,7 +1,7 @@
 ---
 date: 2026-12-27T09:00:00+07:00
 title: "Tailwind Box Shadow"
-group: ""
+group: "Tailwind"
 sorts: 1
 terms: "programming"
 owner: Laras Kinanthi Annanto
