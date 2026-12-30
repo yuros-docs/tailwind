@@ -1,13 +1,15 @@
-### date  : 26-12-28
+- - -
+### date  : 26-12-28T09:00:00+07:00
 ### title : Hover, Focus, & Other States
 ### group : Tailwind CSS
 ### sorts : 1
 ### terms : programming
 ### owner : Naura Poppy Kirana
 ### description : Memahami penggunaan interactive states pada Tailwind CSS, meliputi Hover, Focus, dan berbagai state lainnya  untuk mengatur tampilan elemen berdasarkan interaksi pengguna.
+- - -
 
 # STATE INTERAKTIF: HOVER, FOCUS, & OTHER STATES
-### General
+## General
 Tailwind CSS memungkinkan kita mengatur tampilan elemen berdasarkan kondisi tertentu, seperti saat kursor diarahkan ke elemen (hover), saat elemen dipilih atau diklik (focus), dan kondisi lainnya.
 
 Caranya hampir sama seperti penggunaan responsive design di Tailwind CSS, yaitu dengan menambahkan awalan tertentu pada class yang digunakan.
@@ -802,7 +804,7 @@ module.exports = {
 
 Config di atas merupakan pengaturan variant bawaan Tailwind CSS. Jika ingin mengubah variant yang tersedia, kita bisa menyesuaikannya melalui file tailwind.config.js.
 
-### Attributes
+## Attribute
 State variants adalah prefix pada Tailwind CSS yang digunakan untuk mengatur tampilan elemen berdasarkan kondisi tertentu. Prefix ini ditambahkan sebelum utility class.
 
 Beberapa state variants yang tersedia, yaitu:
@@ -823,8 +825,8 @@ Beberapa state variants yang tersedia, yaitu:
 - last: – Mengatur tampilan elemen yang menjadi anak terakhir.
 - odd: – Mengatur tampilan elemen yang berada pada urutan ganjil.
 - even: – Mengatur tampilan elemen yang berada pada urutan genap.
-### . Examples
-### Contoh 1 – Hover
+## Example
+### Code Snippet  1 – Hover
 
 Mengubah warna latar belakang tombol ketika kursor diarahkan ke tombol.
 
@@ -834,7 +836,7 @@ HTML
   Hover me
 </button>
 
-### Contoh 2 – Focus
+### Code Snippet  2 – Focus
 
 Memberikan efek ring pada input ketika elemen tersebut mendapatkan fokus.
 
@@ -842,7 +844,7 @@ HTML
 
 <input class="focus:ring-2 focus:ring-blue-600">
 
-### Contoh 3 – Active
+### Code Snippet 3  – Active
 
 Mengubah warna latar belakang tombol ketika tombol sedang ditekan.
 
@@ -852,7 +854,7 @@ HTML
   Click me
 </button>
 
-### Contoh 4 – Disabled
+### Code Snippet  4 – Disabled
 
 Mengurangi tingkat transparansi tombol ketika tombol berada dalam kondisi nonaktif.
 
@@ -862,7 +864,7 @@ HTML
   Submit
 </button>
 
-### Contoh 5 – Visited
+### Code Snippet  5 – Visited
 
 Mengubah warna tautan ketika tautan tersebut sudah pernah dikunjungi.
 
@@ -872,15 +874,16 @@ HTML
   Link
 </a>
 
-### Security and Privacy
+## Security and Privacy
 Pada materi ini tidak terdapat pembahasan khusus mengenai keamanan dan privasi. Materi lebih berfokus pada pengaturan tampilan elemen berdasarkan kondisi atau interaksi pengguna.
-### Technical Summary
+## Technical Summary
 Tailwind CSS menyediakan state variants untuk mengatur tampilan elemen berdasarkan kondisi tertentu, seperti hover, focus, active, dan disabled.
 
 State variants digunakan dengan menambahkan prefix sebelum utility class. Selain itu, pengguna dapat mengatur variant yang tersedia melalui bagian variants pada file tailwind.config.js.
 
 Tailwind CSS juga memungkinkan pengguna membuat variant sendiri menggunakan directive @variants atau custom variant plugin.
-### Specifications
+
+## Specifications
 Beberapa ketentuan penggunaan state variants pada Tailwind CSS, yaitu:
 - State variant ditulis sebagai prefix sebelum utility class, contohnya hover:bg-red-700.
 - Tidak semua variant tersedia secara default untuk setiap utility.
@@ -890,7 +893,7 @@ Beberapa ketentuan penggunaan state variants pada Tailwind CSS, yaitu:
 - Custom variant dapat dibuat menggunakan @variants atau variant plugin.
 - Variant motion-safe dan motion-reduce dapat digabungkan dengan responsive variant maupun variant lain, seperti hover.
 
-### Compatibility (Kompatibilitas)
+## Compatibility (Kompatibilitas)
 Pada materi ini, pembahasan kompatibilitas browser secara khusus terdapat pada variant focus-visible.
 - Chrome, Edge, dan Firefox mendukung focus-visible secara native.
 - Untuk mendapatkan dukungan browser yang lebih luas, diperlukan polyfill JavaScript dan PostCSS.
@@ -910,7 +913,7 @@ module.exports = {
   }
 }
 
-### References
+## References
 1. Hover, Focus, & Other States – Tailwind CSS v2
 2. Configuring Variants – Tailwind CSS v2
 3. Variants Directive – Tailwind CSS v2
