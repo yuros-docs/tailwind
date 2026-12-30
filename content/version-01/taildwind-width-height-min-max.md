@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "Tailwind Width, Height, mix-max width dan height"
 group: "Tailwind"
 sorts: 26 
-terms: "programming"
+terms: "Framework"
 owner: Susilawati
 description: "Cara mengatur lebar, tinggi, serta batas min-max elemen menggunakan class utilitas Tailwind CSS"
 ---
@@ -100,7 +100,7 @@ Pada Tailwind CSS v2, awalan breakpoint seperti `sm:`, `md:`, dan `lg:` digunaka
 ```
 Pengembang juga dapat menyesuaikan skala ukuran melalui file `tailwind.config.js`, termasuk `theme.spacing`, `theme.width`, `theme.height`, `theme.minWidth`, `theme.maxWidth`, `theme.minHeight`, dan `theme.maxHeight`. Dokumentasi v2 juga membahas pengaturan *variants* serta cara menonaktifkan utility tertentu.
 
-## Attributes
+## Attribute
 | Class Tailwind CSS v2 | Properti CSS | Fungsi |
 |---|---|---|
 | `w-24` | `width: 6rem` | Menentukan lebar tetap. |
@@ -114,19 +114,19 @@ Pengembang juga dapat menyesuaikan skala ukuran melalui file `tailwind.config.js
 | `max-h-64` | `max-height: 16rem` | Membatasi tinggi maksimum. |
 
 ## Example
-### Code Snippet 1: Lebar Kartu Buku
+### Code Snipet 1: Lebar Kartu Buku
 ```html
 <div class="w-64 bg-gray-100 p-4">Kartu Buku</div>
 ```
 **Penjelasan:** `w-64` mengatur lebar kartu buku menjadi `16rem`.
 
-### Code Snippet 2: Tinggi Gambar Buku
+### Code Snipet 2: Tinggi Gambar Buku
 ```html
 <img class="h-48" src="sampul.jpg" alt="Sampul buku">
 ```
 **Penjelasan:** `h-48` mengatur tinggi gambar menjadi `12rem`. File `sampul.jpg` harus tersedia.
 
-### Code Snippet 3: Batas Lebar Formulir
+### Code Snipet 3: Batas Lebar Formulir
 ```html
 <form class="w-full max-w-md">
   <input class="w-full" type="text" aria-label="Cari buku">
@@ -134,13 +134,13 @@ Pengembang juga dapat menyesuaikan skala ukuran melalui file `tailwind.config.js
 ```
 **Penjelasan:** Formulir dapat memenuhi lebar ruang yang tersedia, tetapi dibatasi hingga `28rem`.
 
-### Code Snippet 4: Tinggi Minimum Halaman
+### Code Snipet 4: Tinggi Minimum Halaman
 ```html
 <main class="min-h-screen bg-gray-50">Daftar Koleksi</main>
 ```
 **Penjelasan:** `min-h-screen` membuat area utama setidaknya setinggi viewport.
 
-### Code Snippet 5: Lebar Responsif Daftar Buku
+### Code Snipet 5: Lebar Responsif Daftar Buku
 ```html
 <section class="w-full md:w-1/2 max-w-lg">
   Daftar Buku
