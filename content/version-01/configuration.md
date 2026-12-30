@@ -3,9 +3,9 @@ date: 2026-12-24T09:00:00+07:00
 title: "configuration"
 group: "tailwind"
 sorts: 37
-terms: "programing"
+terms: "framework css/styling"
 owner: Aston Kelana Untara
-description: "content description"
+description: "dokumentasi konfigurasi tailwind"
 ---
 
 ## General
@@ -192,19 +192,13 @@ Java threads are governed by the Java Language Specification (JLS Chapter 17), t
 
 ## Compability
 
-- Versi Framework: Dokumentasi ini khusus untuk Tailwind CSS v2 (v2.2.16).
-  Beberapa opsi dan perilaku (seperti `variants`, `purge`, `darkMode: false`)
-  berbeda dengan Tailwind CSS v3+.
-- Lingkungan Runtime & Build: Berjalan di atas Node.js menggunakan format modul
-  CommonJS (`module.exports` dan `require`) serta terintegrasi dengan PostCSS
-  (`postcss.config.js`) dan Autoprefixer.
-- Kompatibilitas Templating: Opsi `separator` secara khusus disediakan untuk
-  mendukung bahasa templating seperti Pug yang tidak mendukung karakter khusus
-  (seperti titik dua `:`) pada nama class.
-- Kompatibilitas CSS/Library Eksternal: Opsi `prefix` dan `important` (terutama
-  selector strategy seperti `'#app'`) kompatibel untuk proyek yang menggabungkan
-  Tailwind dengan CSS lama atau library JavaScript pihak ketiga.
+| Aspek | Detail | Catatan Kompatibilitas |
+| --- | --- | --- |
+| Versi Framework | Tailwind CSS v2 (`v2.2.16`) | Beberapa opsi dan perilaku (seperti `variants`, `purge`, `darkMode: false`) berbeda dengan Tailwind CSS v3+ |
+| Lingkungan Runtime & Build | Node.js dengan format modul CommonJS (`module.exports` dan `require`) | Terintegrasi dengan PostCSS (`postcss.config.js`) dan Autoprefixer |
+| Kompatibilitas Templating | Opsi `separator` | Disediakan khusus untuk bahasa templating seperti Pug yang tidak mendukung karakter khusus (misalnya `:`) pada nama class |
+| Kompatibilitas CSS/Library Eksternal | Opsi `prefix` dan `important` (terutama selector strategy seperti `'#app'`) | Kompatibel untuk proyek yang menggabungkan Tailwind dengan CSS lama atau library JavaScript pihak ketiga |
 
 ## Reference
 
-https://v2.tailwindcss.com/docs/configuration
+Tailwind Labs. (n.d.). *Configuration*. https://v2.tailwindcss.com/docs/configuration
