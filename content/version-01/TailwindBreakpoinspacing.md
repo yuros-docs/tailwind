@@ -77,7 +77,7 @@ module.exports = {
 </div>
 ```
 
-### Security and Privacy
+## Security and Privacy
 
 Breakpoints dan Customizing Spacing tidak mengatur keamanan atau penyimpanan data pengguna secara langsung. Keduanya lebih berfokus pada pengaturan tampilan dan ukuran elemen website.
 
@@ -91,11 +91,14 @@ pada kedua halaman dokumentasi tersebut tidak membahas spesifikasi teknis khusus
 
 ## Compability
 
-- HTML: Digunakan untuk menerapkan class Tailwind CSS pada elemen website.
-- CSS: Digunakan untuk mengatur tampilan, ukuran, dan jarak elemen.
-- JavaScript: Digunakan untuk mengatur konfigurasi breakpoint dan spacing.
-- PostCSS: Digunakan untuk memproses kode Tailwind CSS menjadi CSS.
+| Teknologi | Compatibility |
+|---|---|
+| HTML | Menerapkan class Tailwind CSS pada elemen website. |
+| CSS | Mengatur tampilan elemen website. |
+| JavaScript | Mengatur konfigurasi breakpoint dan spacing. |
+| PostCSS | Memproses kode Tailwind CSS menjadi CSS. |
 
 ## Reference
+
 - Tailwind CSS. (n.d.). *Breakpoints*. Tailwind CSS v2. https://v2.tailwindcss.com/docs/breakpoints
 - Tailwind CSS. (n.d.). *Customizing spacing*. https://v2.tailwindcss.com/docs/customizing-spacing
