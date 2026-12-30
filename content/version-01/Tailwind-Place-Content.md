@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Tailwind Place Content"
 group: "Tailwind"
 sorts: 3
-terms: "programing"
+terms: "framework"
 owner: "Salsabila Lutfiyah Azizah (1251170094, Kelas 3C)"
 description: "Transliterasi dan 5 contoh penggunaan utilitas place-content pada Tailwind CSS"
 ---
@@ -63,4 +63,4 @@ Merupakan shorthand CSS Grid/Flexbox (`place-content`) untuk menyelaraskan blok 
 | `place-content-stretch` | Didukung | Didukung | Semua browser modern |
 
 ## Reference
-Place Content—Tailwind CSS. Diambil 26 Desember 2026, dari https://tailwindcss.com/docs/place-content
+Place Content—Tailwind CSS. (t.t.). Diambil 26 Desember 2026, dari https://tailwindcss.com/docs/place-content
