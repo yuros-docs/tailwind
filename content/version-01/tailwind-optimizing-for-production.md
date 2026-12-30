@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-24T09:00:00+07:00
 title: "Optimizing for Production / PurgeCSS"
 group: "Tailwind"
 sorts: 6
-terms: "Programing"
+terms: "framework"
 owner: Mohandes Faiz Ezzati
 description: "Dokumentasi optimasi ukuran berkas Tailwind CSS v2 untuk lingkungan produksi menggunakan opsi purge dan PurgeCSS."
 ---
@@ -21,7 +21,7 @@ Beberapa opsi konfigurasi utama pada properti `purge` di `tailwind.config.js` (T
 
 ## Example
 
-### code snippet 1
+###  code snipet 1
 ```javascript
 module.exports = {
   purge: [
@@ -35,7 +35,7 @@ module.exports = {
 };
 ```
 
-### code snippet 2
+###  code snipet 2
 ```javascript
 const manualPurgeConfig = {
   purge: {
@@ -45,7 +45,7 @@ const manualPurgeConfig = {
 };
 ```
 
-### code snippet 3
+###  code snipet 3
 ```javascript
 const safelistPurgeConfig = {
   purge: {
@@ -60,7 +60,7 @@ const safelistPurgeConfig = {
 };
 ```
 
-### code snippet 4
+###  code snipet 4
 ```javascript
 const remark = require('remark');
 const transformPurgeConfig = {
@@ -75,7 +75,7 @@ const transformPurgeConfig = {
 };
 ```
 
-### code snippet 5
+###  code snipet 5
 ```javascript
 const removeAllConfig = {
   purge: {
@@ -110,4 +110,4 @@ const removeAllConfig = {
 | Browser Modern (Chrome, Edge, Firefox, Safari, Opera) | Didukung Penuh | Menghasilkan keluaran CSS standar yang ringkas dan kompatibel lintas browser. |
 
 ## Reference
-• Tailwind Labs. (2026). Optimizing for Production - Tailwind CSS v2. tailwindcss.com<br>
+- Tailwind Labs. (2026). Optimizing for Production - Tailwind CSS v2. tailwindcss.com
