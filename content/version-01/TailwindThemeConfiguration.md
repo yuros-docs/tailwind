@@ -122,7 +122,11 @@ Pengaturan tema pada Tailwind CSS dapat disesuaikan dengan kebutuhan proyek. Pen
 
 ## Compability
 
-tema konfigurasi menggunakan file tailwind.config.js dan sesuai dengan struktur Tailwind CSS V2. Konfigurasi ini dapat digunakan untuk mengatur warna, ukuran tulisan, jarak, dan tampilan responsif. Jika digunakan pada versi Tailwind yang lebih baru, perlu menyesuaikan kembali aturan konfigurasinya.
+| Teknologi | Compatibility |
+|---|---|
+| Tailwind CSS V2 | Mendukung konfigurasi melalui `tailwind.config.js`. |
+| Tailwind CSS versi terbaru | Memerlukan penyesuaian konfigurasi. |
 
 ## Reference
+
 Tailwind Labs. (n.d.). *Theme configuration*. Tailwind CSS. https://v2.tailwindcss.com/docs/theme
