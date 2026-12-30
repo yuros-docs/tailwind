@@ -23,8 +23,7 @@ Tailwind CSS adalah framework CSS dengan pendekatan utility-first: Anda menyusun
 Conain of example of code
 
 ###  code snipet 1
-
-
+```
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -68,9 +67,9 @@ Conain of example of code
 
 </body>
 </html>
-
+```
 ###  code snipet 2
-
+```
 Menyusun bar navigasi memakai utility Flexbox agar judul ada di sebelah kiri dan daftar menu ada di sebelah kanan.
 
 ```html
@@ -84,9 +83,9 @@ Menyusun bar navigasi memakai utility Flexbox agar judul ada di sebelah kiri dan
     </a>
   </div>
 </nav>
-
+```
 ###  code snipet 3
-
+```
 Membuat dua variasi alert (sukses dan peringatan) cukup dengan mengganti utility warna dari `green` ke `yellow`.
 
 ```html
@@ -111,12 +110,12 @@ Membuat dua variasi alert (sukses dan peringatan) cukup dengan mengganti utility
     Perhatian
   </span>
 </div>
-
+```
 ###  code snipet 4
 
 Contoh tata letak *mobile-first*: di layar sempit susunannya vertikal, lalu saat lebar layar mencapai `sm` (`>= 640px`) otomatis berubah jadi menyamping horizontal.
 
-```html
+```
 <div class="py-8 px-8 max-w-sm w-full mx-auto bg-white rounded-xl shadow-md space-y-2 sm:py-4 sm:flex sm:items-center sm:space-y-0 sm:space-x-6">
   <div class="mx-auto sm:mx-0 flex-shrink-0 h-20 w-20 rounded-full bg-pink-500 flex items-center justify-center text-white text-2xl font-bold">
     AN
@@ -131,12 +130,12 @@ Contoh tata letak *mobile-first*: di layar sempit susunannya vertikal, lalu saat
     </button>
   </div>
 </div>
-
+```
 ###  code snipet 5
 
 Kartu notifikasi dengan ikon, judul, pesan, sudut membulat, dan bayangan tanpa menulis CSS kustom.
 
-```html
+```
 <div class="p-6 max-w-sm mx-auto bg-white rounded-xl shadow-md flex items-center space-x-4">
   <div class="flex-shrink-0">
     <div class="h-12 w-12 rounded-full bg-indigo-500 flex items-center justify-center text-white font-bold text-lg">
@@ -148,7 +147,7 @@ Kartu notifikasi dengan ikon, judul, pesan, sudut membulat, dan bayangan tanpa m
     <p class="text-gray-500">Kamu mendapat pesan baru dari Kelas 3C!</p>
   </div>
 </div>
-
+```
 ## Security and Privacy
 
 Validasi data dari pengguna sebelum Anda memakainya untuk membentuk class CSS, misalnya dengan daftar pilihan yang diizinkan, dan tulis setiap nama class secara utuh
