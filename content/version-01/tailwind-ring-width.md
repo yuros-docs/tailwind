@@ -2,7 +2,7 @@
 date: 2026-12-28T21:59:00+07:00
 title: "Tailwind Ring Width (Outline Focus)"
 group: "Tailwind"
-sorts: 33
+sorts: 12
 terms: "styling"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi utilitas Ring Width pada Tailwind CSS v2 untuk membuat outline ring berbasis box-shadow, indikator fokus, dan ring inset."
@@ -98,6 +98,25 @@ module.exports = {
 }
 ```
 
+## Security and Privacy
+
+* **Aksesibilitas & keamanan interaksi:** Menghapus `outline` bawaan browser (`focus:outline-none`) tanpa menggantinya dengan indikator fokus yang kontras (seperti `focus:ring-2`) dapat menurunkan aksesibilitas navigasi papan ketik dan berisiko menyembunyikan fokus aktif pada antarmuka autentikasi atau form sensitif.
+* **Kebocoran data / privasi:** Utilitas `ringWidth` bekerja sepenuhnya di sisi klien melalui CSS sehingga tidak mengirim telemetri, kredensial, atau data pengguna ke server eksternal.
+* **Keamanan konfigurasi:** Pastikan nilai kustom pada `theme.ringWidth` atau `variants.ringWidth` dikelola di berkas konfigurasi build yang terkontrol agar tidak menimbulkan *override* gaya tak terduga pada komponen kritis.
+
+## Technical Summary
+
+* **Mekanisme komposisi:** Tailwind CSS v2 mensimulasikan *ring* dengan menumpuk lapisan `box-shadow` menggunakan variabel CSS (`--tw-ring-inset`, `--tw-ring-offset-shadow`, `--tw-ring-shadow`, dan `--tw-shadow`).
+* **Dampak tata letak:** Karena berbasis `box-shadow`, perubahan ketebalan ring tidak memicu *reflow* dimensi kotak elemen seperti `border-width` konvensional.
+* **Batasan visual:** `box-shadow` tidak ikut terpotong oleh `overflow: hidden` pada elemen itu sendiri (kecuali pada kontainer induknya), dan tidak memengaruhi *hit-testing* atau alur fokus DOM.
+
+## Spesifications
+
+* **Framework target:** Tailwind CSS v2.x (plugin inti `ringWidth`).
+* **Satuan nilai:** Panjang CSS valid (umumnya `px` atau `rem`, misalnya `0px`, `1px`, `2px`, `3px`, `4px`, `8px`).
+* **Kunci konfigurasi:** `theme.ringWidth`, `theme.extend.ringWidth`, `variants.ringWidth`, `corePlugins.ringWidth`.
+* **Ketergantungan runtime:** Tidak ada runtime JavaScript; dikompilasi saat fase *build* PostCSS.
+
 ## Compability
 
 | Teknologi / Konteks | Tingkat Kompatibilitas | Catatan |
@@ -110,4 +129,5 @@ module.exports = {
 
 ## Reference
 
-* Tailwind Labs. (n.d.). *Ring Width - Tailwind CSS (v2 documentation)*. https://v2.tailwindcss.com/docs/ring-width
+- Tailwind Labs. (n.d.). *Ring Width - Tailwind CSS (v2 documentation)*. https://v2.tailwindcss.com/docs/ring-width
+- Mozilla Developer Network. (n.d.). *box-shadow - CSS: Cascading Style Sheets*. https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow
