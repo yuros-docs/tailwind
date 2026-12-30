@@ -142,9 +142,26 @@ Penggunaan z-index tidak secara langsung memengaruhi keamanan data. Namun, penga
 
 `Z-Index` digunakan untuk mengatur urutan elemen yang saling bertumpuk. Semakin besar nilainya, elemen biasanya akan tampil lebih depan jika berada dalam stacking context yang sama.
 
+## Spesifications
+
+| Spesifikasi | Keterangan |
+| --- | --- |
+| Properti CSS | `z-index` |
+| Kelas bawaan | `z-0`, `z-10`, `z-20`, `z-30`, `z-40`, `z-50`, `z-auto` |
+| Responsif | Awalan breakpoint, misalnya `md:z-50` |
+| Nilai negatif | Ditambahkan melalui `theme.extend.zIndex` pada v2 |
+| Konfigurasi | `tailwind.config.js` |
+
+
 ## Compability
 
-Z-Index dapat digunakan bersama HTML dan CSS pada proyek Tailwind CSS. Pengaturannya juga bisa dikombinasikan dengan utility position, Flexbox, dan Grid untuk mengatur tampilan elemen.
+| Teknologi | Dukungan | Keterangan |
+| --- | --- | --- |
+| Tailwind CSS v2 | Didukung | Acuan dokumentasi ini |
+| Tailwind CSS v3 dan v4 | Sebagian berbeda | Contoh gradasi `bg-gradient-to-r` menjadi `bg-linear-to-r` pada v4 |
+| HTML | Didukung | Ditulis pada atribut `class` |
+| Flexbox dan Grid | Didukung | Dapat dikombinasikan |
+
 
 
 ## Reference
