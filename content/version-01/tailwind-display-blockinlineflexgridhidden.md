@@ -3,7 +3,7 @@ date: 2026-12-28T21:00:00+07:00
 title: "Display (Block, Inline, Flex, Grid, Hidden)"
 group: "TAILWIND"
 sorts: 30
-terms: "programing"
+terms: "styling"
 owner: puja rahma andini
 description: "Dokumentasi kelas utilitas display di Tailwind CSS (block, inline, flex, grid, hidden), breakpoint responsif, serta konfigurasi variants dan corePlugins."
 ---
