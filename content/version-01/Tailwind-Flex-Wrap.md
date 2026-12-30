@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00 |
-| **title** | Tailwind Flex Wrap |
-| **group** | Tailwind |
-| **sorts** | 42 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** | Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Tailwind Flex Wrap |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Tailwind Flex Wrap"
+group: "Tailwind"
+sorts: 42
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Tailwind Flex Wrap"
+---
 
 ## General
 Flex wrap di Tailwind CSS itu kumpulan kelas utilitas buat ngatur apakah item di dalam kontainer flex boleh turun ke baris baru pas ruangnya tidak cukup. Ada flex-nowrap buat maksa tetap satu baris, terus ada flex-wrap buat turun baris secara normal, dan ada flex-wrap-reverse buat membungkus ke arah kebalikan. Kita juga bisa pasang awalan breakpoint kayak md:flex-wrap-reverse, serta ngatur variants atau matiin fiturnya di tailwind.config.js.
@@ -120,7 +120,13 @@ Tidak ada dampak langsung ke keamanan atau privasi data dari kelas flex wrap, cu
 ## Technical Summary
 Kelas utilitas ini memetakan langsung ke properti CSS flex-wrap kayak nowrap, wrap, wrap-reverse dan bisa diatur lewat variants.extend.flexWrap atau corePlugins.flexWrap di tailwind.config.js
   
-## Compatibility
+## Spesifications
+- Properti CSS yang dipakai: flex-wrap.
+- Kelas utilitas: flex-nowrap, flex-wrap, dan flex-wrap-reverse.
+- Berlaku pada kontainer yang sudah pakai flex atau inline-flex.
+- Mendukung awalan breakpoint seperti sm:, md:, lg:, dan xl:.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Tailwind CSS v2 | Tersedia | Mengacu ke dokumentasi v2 (variants.extend.flexWrap) |
@@ -128,4 +134,4 @@ Kelas utilitas ini memetakan langsung ke properti CSS flex-wrap kayak nowrap, wr
 | HTML5 | Tersedia | Dipakai bersama kelas flex di kontainer |
 
 ## Reference
-Tailwind CSS. (n.d.). Flex wrap. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/flex-wrap
+- ref 1: Tailwind CSS. (n.d.). Flex wrap. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/flex-wrap
