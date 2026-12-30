@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09.00+07.00
 title: TAILWIND CSS RESPONSIVE DESIGN
 group: Tailwind CSS
 sorts: 1
