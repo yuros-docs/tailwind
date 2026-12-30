@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: Tailwind, Object Positions
 group: Tailwind
 sorts: 27
-terms: Programing
+terms: Framework
 owner: Muhammad Taqy Asyam 
 description: Dokumentasi Tailwind bagian Object Positions . Berisi fitur-fitur/properti yang dimiliki serta penjelasan dan juga contoh.
 ---
@@ -12,8 +12,6 @@ description: Dokumentasi Tailwind bagian Object Positions . Berisi fitur-fitur/p
 Object Positions adalah fungsi untuk mengontrol bagaimana konten elemen yang diganti harus diposisikan di dalam wadahnya.
 
 ## Attribute
-
-Kelas :
 ### object-top-left : Objek berada di bagian atas sebelah kiri.
 ### object-top : Objek berada di bagian atas.
 ### object-top-right : Objek berada di bagian atas sebelah kanan.
@@ -53,7 +51,7 @@ Untuk meletakkan objek di bagian tengah :
 - object-(custom-property) : Untuk menambahkan fungsi secara otomatis.
 - object-(value) : Untuk mengatur posisi objek berdasarkan nilai yang sepenuhnya kustom.
 
-## Spesification 
+## Specifications
 - Modul Gambar CSS Level 3
   
 ## Compability
