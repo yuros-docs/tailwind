@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29
-title: "Tailwind: Customizing Colors"
-group: "Tailwind CSS v2"
+date: 2026-12-29T06:30:00+07:00
+title: "tailwind: customizing colors"
+group: "tailwind CSS v2"
 sorts: 1
-terms: "programing"
-owner: Shalwa Hilma
-description: "Mangatur dan menyesuaikan palet warna pada Tailwind CSS v2."
+terms: "framework"
+owner: shalwa hilma
+description: "mangatur dan menyesuaikan palet warna pada Tailwind CSS v2."
 ---
 
 ## General
