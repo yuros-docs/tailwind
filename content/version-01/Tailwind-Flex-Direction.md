@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00 |
-| **title** | Tailwind Flex Direction |
-| **group** | Tailwind |
-| **sorts** | 41 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** | Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Tailwind Flex Direction |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Tailwind Flex Direction"
+group: "Tailwind"
+sorts: 41
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Tailwind Flex Direction"
+---
 
 ## General
 Flex direction di Tailwind CSS itu kumpulan kelas utilitas buat ngatur arah susunan item di dalam kontainer flex flex-row, flex-row-reverse, flex-col, dan flex-col-reverse. Kita juga bisa ngubah arahnya sesuai ukuran layar pakai awalan breakpoint kayak md:flex-row, serta ngatur variants atau mematikan fiturnya lewat tailwind.config.js.
@@ -113,7 +113,13 @@ Tidak ada dampak langsung ke keamanan atau privasi data dari kelas flex directio
 ## Technical Summary
 Kelas utilitas ini memetakan langsung ke properti CSS flex-direction kayak row, row-reverse, column, column-reverse dan bisa diatur variant atau dinonaktifkan lewat tailwind.config.js.
 
-## Compatibility
+## Spesifications
+- Properti CSS yang dipakai: flex-direction.
+- Kelas utilitas: flex-row, flex-row-reverse, flex-col, dan flex-col-reverse.
+- Berlaku pada kontainer yang sudah pakai flex atau inline-flex.
+- Mendukung awalan breakpoint seperti sm:, md:, lg:, dan xl:.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Tailwind CSS v2 | Tersedia | Mengacu ke dokumentasi v2 (variants.extend.flexDirection) |
@@ -121,4 +127,4 @@ Kelas utilitas ini memetakan langsung ke properti CSS flex-direction kayak row, 
 | HTML5 | Tersedia | Dipakai bersama kelas flex di kontainer |
 
 ## Reference
-Tailwind CSS. (n.d.). Flex direction. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/flex-direction
+- ref 1: Tailwind CSS. (n.d.). Flex direction. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/flex-direction
