@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Tailwind Flex Direction"
 group: "Tailwind"
 sorts: 41
-terms: "programing"
+terms: "Framework"
 owner: Muhamad Zulfi Alfa Rhizzi
 description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Tailwind Flex Direction"
 ---
