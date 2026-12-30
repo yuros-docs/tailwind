@@ -1,9 +1,9 @@
 ---
 date: 2026-12-29T06:40:00+07:00
 title: Tailwind CSS v2 Dark Mode
-group:Tailwind
+group: Tailwind
 sorts: 6
-terms: "programing"
+terms: "framework/styling"
 owner: Raihan Ahmad Priyono
 description: Panduan singkat dan sederhana cara mengaktifkan dan menggunakan fitur dark mode pada Tailwind css v2
 ---
@@ -29,29 +29,29 @@ Stacking Variants: Varian dark dapat digabung dengan varian responsif atau state
  
 ###  code snipet 1
 Mengaktifkan mode gelap otomatis berdasarkan sistem operasi (media) di tailwind.config.js
-
+```
 module.exports = {
   darkMode: 'media',
 }
-
+```
 ###  code snipet 2
 Mengaktifkan mode gelap manual (class) di tailwind.config.js
-
+```
 module.exports = {
   darkMode: 'class',
 }
-
+```
 ###  code snipet 3
 Penggunaan varian dark: pada komponen kartu HTML
-
+```
 <div class="bg-white dark:bg-gray-800">
   <h1 class="text-gray-900 dark:text-white">Mode Gelap</h1>
   <p class="text-gray-600 dark:text-gray-300">Teks ini menyesuaikan tema.</p>
 </div>
-
+```
 ###  code snipet 4
 Mengaktifkan mode gelap secara manual dengan menambahkan kelas dark pada tag <html>
-
+```
 <html class="dark">
 <body>
   <div class="bg-white dark:bg-black text-black dark:text-white">
@@ -59,14 +59,14 @@ Mengaktifkan mode gelap secara manual dengan menambahkan kelas dark pada tag <ht
   </div>
 </body>
 </html>
-
+```
 ###  code snipet 5
 Menggabungkan varian responsif, mode gelap, dan hover (lg:dark:hover:)
-
+```
 <button class="bg-blue-500 lg:dark:hover:bg-white">
   Tombol
 </button>
-
+```
 ## Security and Privacy
 Penyimpanan Preferensi Lokal: Jika menggunakan strategi class dengan tombol toggle, preferensi tema pengguna biasanya disimpan di localStorage browser tanpa perlu mengirim data pribadi ke server
 
@@ -87,7 +87,12 @@ Opsi Konfigurasi: darkMode (false | 'media' | 'class')
 Mekanisme CSS: Menggunakan media query @media (prefers-color-scheme: dark) atau selektor kelas .dark
 
 ## Compability
-Pernyataan ini memiliki kompabilitas dengan Tailwind CSS v2.0+, HTML, CSS modern, Javascript (localstorage), dan OS Dark Mode 
+| Teknologi | Status Kompabilitas | Keterangan |
+| --- | --- | --- |
+| Tailwind CSS v2.0+ | didukung penuh| Fitur dark mode bawaan mulai tersedia pada versi 2.0 |
+| HTML & CSS Modern | didukung penuh | Bekerja langsung menggunakan kelas utilitas dan CSS standar |
+| JavaScript (localStorage) | didukung | Digunakan untuk menyimpan pilihan tema pengguna pada strategi class |
+| OS Dark Mode (Windows/macOS/Linux) |didukung| Didukung otomatis melalui strategi media (prefers-color-scheme) |
 
-## Reference
-https://v2.tailwindcss.com/docs/dark-mode
+## ReferenceTailwind 
+CSS. (n.d.). Dark mode. Diakses pada 29 Desember 2026, dari https://v2.tailwindcss.com/docs/dark-mode
