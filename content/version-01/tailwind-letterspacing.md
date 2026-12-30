@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Letter Spacing (Tracking)"
 group: "Tailwind"
 sorts: 1
-terms: "programming"
+terms: "framework"
 owner: Mutiara Firsty Medinna
 description: "Penjelasan dan contoh tracking pada Tailwind CSS v2"
 ---
@@ -22,6 +22,7 @@ description: "Penjelasan dan contoh tracking pada Tailwind CSS v2"
 | tracking-wider | letter-spacing: 0.05em |
 | tracking-widest |	letter-spacing: 0.1em |
 
+## Example
 ### Letter Spacing (Tracking)
 #### Code Snipet 1: huruf dirapatkan
 ```
