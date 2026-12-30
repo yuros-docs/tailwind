@@ -830,8 +830,7 @@ Beberapa state variants yang tersedia, yaitu:
 
 Mengubah warna latar belakang tombol ketika kursor diarahkan ke tombol.
 
-HTML
-
+```html
 <button class="bg-red-500 hover:bg-red-700">
   Hover me
 </button>
@@ -840,39 +839,42 @@ HTML
 
 Memberikan efek ring pada input ketika elemen tersebut mendapatkan fokus.
 
-HTML
-
+```html
 <input class="focus:ring-2 focus:ring-blue-600">
+```
 
 ### Code Snippet 3  – Active
 
 Mengubah warna latar belakang tombol ketika tombol sedang ditekan.
 
-HTML
 
+```html
 <button class="bg-green-500 active:bg-green-700">
   Click me
 </button>
+```
 
 ### Code Snippet  4 – Disabled
 
 Mengurangi tingkat transparansi tombol ketika tombol berada dalam kondisi nonaktif.
 
-HTML
 
+```html
 <button class="disabled:opacity-50" disabled>
   Submit
 </button>
+```
 
 ### Code Snippet  5 – Visited
 
 Mengubah warna tautan ketika tautan tersebut sudah pernah dikunjungi.
 
-HTML
 
+```html
 <a href="#" class="text-blue-600 visited:text-purple-600">
   Link
 </a>
+```
 
 ## Security and Privacy
 Pada materi ini tidak terdapat pembahasan khusus mengenai keamanan dan privasi. Materi lebih berfokus pada pengaturan tampilan elemen berdasarkan kondisi atau interaksi pengguna.
@@ -893,7 +895,7 @@ Beberapa ketentuan penggunaan state variants pada Tailwind CSS, yaitu:
 - Custom variant dapat dibuat menggunakan @variants atau variant plugin.
 - Variant motion-safe dan motion-reduce dapat digabungkan dengan responsive variant maupun variant lain, seperti hover.
 
-## Compatibility (Kompatibilitas)
+## Compatibility
 Pada materi ini, pembahasan kompatibilitas browser secara khusus terdapat pada variant focus-visible.
 - Chrome, Edge, dan Firefox mendukung focus-visible secara native.
 - Untuk mendapatkan dukungan browser yang lebih luas, diperlukan polyfill JavaScript dan PostCSS.
@@ -913,7 +915,7 @@ module.exports = {
   }
 }
 
-## References
+## Reference
 1. Hover, Focus, & Other States – Tailwind CSS v2
 2. Configuring Variants – Tailwind CSS v2
 3. Variants Directive – Tailwind CSS v2
