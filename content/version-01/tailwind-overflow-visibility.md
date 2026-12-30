@@ -1,12 +1,11 @@
 ---
-date: 2026-12-27
-title: Tailwind Overflow dan Visibility
-Group: Tailwind
-sorts: 7
-Terms: Programming
+date: 2026-12-27T15:00:00+07:00
+title: "Tailwind Overflow dan Visibility"
+group: "Tailwind"
+sorts: 10 (Layout)
+terms: "programing"
 owner: Refa Medina
-Description: Dokumentasi 5 Contoh dari Tailwind Overflow dan Visibility
-
+description: "Dokumentasi 5 contoh Tailwind Overflow dan Visibility"
 ---
 
 ## General
@@ -40,37 +39,46 @@ visible: Menampilkan elemen pada halaman web.
 invisible: Menyembunyikan elemen tanpa menghilangkan ruang tata letaknya.
 
 ## Example
-###  Contoh 1
 
+
+
+###  contoh 1: Scroll Otomatis dan Terlihat
+
+```
 <div class="overflow-auto visible h-32 w-64">
-
 </div>
+```
 
-###  Contoh 2
+###  contoh 2: Potong Konten dan Tersembunyi
 
+```
 <div class="overflow-hidden invisible h-32">
-
 </div>
+```
 
-###  Contoh 3
+###  contoh 3: Scroll Tetap dan Terlihat
 
+```
 <div class="overflow-scroll visible h-32 w-64">
+ </div>
+```
 
-</div>
+###  contoh 4: Responsif Tersembunyi di Layar Sedang
 
-###  Contoh 4
-
+```
 <div class="overflow-auto visible md:invisible">
- 
-</div>
+  </div>
+```
 
-###  Contoh 5
+###  contoh 5: Scroll Horizontal Saja & Terlihat
 
+```
 <div class="overflow-x-auto overflow-y-hidden visible">
-
 </div>
+```
 
 ## Security and Privacy
+
 Penggunaannya perlu diperhatikan agar informasi penting tidak tersembunyi atau sulit diakses.
 
 ## Technical Summary
@@ -78,11 +86,19 @@ Tailwind CSS Overflow menggunakan utility class untuk mengatur perilaku konten y
 
 Tailwind CSS Visibility menggunakan utility class untuk mengatur visibilitas elemen melalui properti CSS visibility.
 
+
 ## Spesifications
+
 Tailwind CSS v2 menggunakan utility-first CSS framework untuk mengatur Overflow dan Visibility pada elemen HTML.
 
 ## Compability
-HTML, CSS Web Browser
+
+| Platform | Keterangan |
+| :--- | :--- |
+| **MariaDB Server** | Mendukung penuh perintah `DELETE` beserta seluruh klausa tambahannya (seperti `RETURNING` mulai versi 10.0.5). |
+| **Database Client** | Dapat dijalankan melalui CLI (MariaDB Client) maupun aplikasi GUI (seperti DBeaver, phpMyAdmin, dan HeidiSQL). |
 
 ## Reference
-Tailwind Labs. (n.d.). Overflow. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/overflow
+
+Tailwind Labs. (n.d.). Overflow. Tailwind CSS v2 Documentation. [https://v2.tailwindcss.com/docs/overflow](https://v2.tailwindcss.com/docs/overflow)
+Tailwind Labs. (n.d.). Visibility. Tailwind CSS v2 Documentation. [https://v2.tailwindcss.com/docs/visibility](https://v2.tailwindcss.com/docs/visibility)
