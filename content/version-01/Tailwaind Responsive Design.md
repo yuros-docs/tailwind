@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09.00+07.00
 title: TAILWIND CSS RESPONSIVE DESIGN
 group: Tailwind CSS
 sorts: 1
@@ -10,10 +10,7 @@ description: Dokumentasi mengenai penggunaan Responsive Design pada Tailwind CSS
 
 
 
-# General
-
-## Pengertian Responsive Design
-
+## General
 Responsive Design adalah fitur pada Tailwind CSS yang digunakan untuk membuat tampilan website menyesuaikan ukuran layar perangkat, seperti smartphone, tablet, laptop, dan desktop.
 
 Tailwind CSS menggunakan sistem breakpoint. Breakpoint merupakan batas ukuran layar tertentu yang menentukan kapan suatu utility class mulai diterapkan.
@@ -30,7 +27,7 @@ Tailwind CSS menggunakan sistem breakpoint. Breakpoint merupakan batas ukuran la
 
 Untuk menggunakan breakpoint, nama prefix ditulis sebelum utility class dan dipisahkan dengan tanda titik dua (`:`). Contohnya, `md:text-center` berarti teks akan berada di tengah ketika ukuran layar mencapai minimal 768px
 
-## Attributes
+## Attribute
 `sm` : mengaktifkan utility pada layar dengan lebar minimal 640px
 `md` : mengaktifkan utility pada layar dengan lebar minimal 768px
  `lg` : mengaktifkan utility pada layar dengan lebar minimal 1024px
@@ -43,13 +40,13 @@ Untuk menggunakan breakpoint, nama prefix ditulis sebelum utility class dan dipi
 
 ## Example
 
-### Code Snippet 1 
+### Code Snipet 1 
 Mengatur lebar gambar
 
 ```html
 <img class="w-16 md:w-32 lg:w-48" src="gambar.jpg" alt="Contoh gambar">
 
-### Code Snippet 2
+###  code snipet 2
 Mengatur tata letak konten
 <div class="md:flex">
   <div>
@@ -61,20 +58,20 @@ Mengatur tata letak konten
   </div>
 </div>
 
-### Code Snippet 3 
+### Code Snipet 3 
 Mengatur posisi teks untuk mobile dan desktop
 <div class="text-center sm:text-left">
   <h1>Belajar Tailwind CSS</h1>
   <p>Contoh penggunaan responsive design.</p>
 </div>
 
-### Code Snippet 4
+### Code Snipet 4
 Mengatur warna berdasarkan breakpoint
 <div class="bg-green-500 md:bg-red-500 lg:bg-green-500">
   Contoh perubahan warna berdasarkan ukuran layar.
 </div>
 
-### Code Snippet 5
+### Code Snipet 5
 Mengatur breakpoint sendiri
 // tailwind.config.js
 module.exports = {
@@ -87,20 +84,23 @@ module.exports = {
   },
 }
 
-# Security and Privacy
+## Security and Privacy
 Responsive Design pada Tailwind CSS tidak secara langsung mengatur keamanan data atau privasi pengguna. Fitur ini lebih berfokus pada penyesuaian tampilan website berdasarkan ukuran layar.
 
 Pengembang tetap perlu memperhatikan keamanan dan privasi ketika membuat website. Informasi pribadi pengguna tidak boleh hanya disembunyikan melalui pengaturan tampilan responsif karena elemen yang disembunyikan pada halaman masih dapat tersedia dalam kode HTML
 
-# Technical Summary
+## Spesification
+tidak ditemukan 
+
+## Technical Summary
 Responsive Design bekerja menggunakan breakpoint untuk menentukan kapan suatu utility class diterapkan. 
 Tailwind CSS menggunakan pendekatan mobile first, yaitu desain dasar dibuat untuk layar kecil terlebih dahulu, kemudian disesuaikan untuk layar yang lebih besar
 
-# Compatibility
+## Compatibility
 Responsive Design Tailwind CSS dapat digunakan bersama HTML untuk memberikan utility class pada elemen halaman website. Sistem breakpoint juga memiliki konsep yang serupa dengan media query pada CSS dan pendekatan mobile first yang digunakan oleh framework lain seperti Bootstrap.
 Tailwind CSS versi 2 menggunakan konfigurasi tailwind.config.js untuk menyesuaikan breakpoint. 
 Penulisan dan pengaturan konfigurasi perlu disesuaikan dengan versi Tailwind CSS yang digunakan
 
-# Reference
+## Reference
 
 Tailwind Labs. (n.d.). *Responsive design*. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/responsive-design#customizing-breakpoints
