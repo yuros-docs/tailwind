@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Optimizing for Production / PurgeCSS"
-Group: "Tailwind"
-Sorts: 6
-Terms: "Programing"
-Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi optimasi ukuran berkas Tailwind CSS v2 untuk lingkungan produksi menggunakan opsi purge dan PurgeCSS."
+date: 2026-12-28
+title: "Optimizing for Production / PurgeCSS"
+group: "Tailwind"
+sorts: 6
+terms: "Programing"
+owner: Mohandes Faiz Ezzati
+description: "Dokumentasi optimasi ukuran berkas Tailwind CSS v2 untuk lingkungan produksi menggunakan opsi purge dan PurgeCSS."
 ---
 
 ## General
@@ -21,22 +21,77 @@ Beberapa opsi konfigurasi utama pada properti `purge` di `tailwind.config.js` (T
 
 ## Example
 
-Contain of example of code
+### code snippet 1
+```javascript
+module.exports = {
+  purge: [
+    './src/**/*.html',
+    './src/**/*.vue',
+    './src/**/*.jsx',
+  ],
+  theme: {},
+  variants: {},
+  plugins: [],
+};
+```
 
-### Contoh 1
-![Tailwind-Production 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production1.png)
+### code snippet 2
+```javascript
+const manualPurgeConfig = {
+  purge: {
+    enabled: true,
+    content: ['./src/**/*.html'],
+  },
+};
+```
 
-### Contoh 2
-![Tailwind-Production 2](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production2.png)
+### code snippet 3
+```javascript
+const safelistPurgeConfig = {
+  purge: {
+    content: ['./src/**/*.html'],
+    safelist: [
+      'bg-blue-500',
+      'text-center',
+      'hover:opacity-100',
+      'lg:text-right',
+    ],
+  },
+};
+```
 
-### Contoh 3
-![Tailwind-Production 3](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production3.png)
+### code snippet 4
+```javascript
+const remark = require('remark');
+const transformPurgeConfig = {
+  purge: {
+    content: ['./src/**/*.{html,md}'],
+    transform: {
+      md: (content) => {
+        return remark().process(content);
+      },
+    },
+  },
+};
+```
 
-### Contoh 4
-![Tailwind-Production 4](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production4.png)
+### code snippet 5
+```javascript
+const removeAllConfig = {
+  purge: {
+    mode: 'all',
+    preserveHtmlElements: false,
+    content: [
+      './src/**/*.js',
+      './node_modules/flatpickr/**/*.js',
+    ],
+  },
+};
+```
 
-### Contoh 5
-![Tailwind-Production 5](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production5.png)
+## Security and Privacy
+• Pembatasan Jalur Pemindaian (Path Traversal): Pastikan pola *glob* pada opsi `content` hanya mengarah ke direktori sumber proyek yang relevan dan tidak memindai direktori sistem atau berkas sensitif guna mencegah kebocoran informasi melalui hasil kompilasi CSS maupun perlambatan proses *build*.<br>
+• Validasi Input Kelas Dinamis: Kelas utilitas yang berasal dari input pengguna atau basis data eksternal tidak boleh disisipkan secara mentah tanpa daftar putih (*safelist*), agar tampilan antarmuka tidak dapat dimanipulasi untuk menyembunyikan elemen keamanan halaman.
 
 ## Technical Summary
 • Pencocokan String Mentah (PurgeCSS): PurgeCSS memindai berkas templat menggunakan ekspresi reguler `/[^<>"'`\s]*[^<>"'`\s:]/g` tanpa mengeksekusi JavaScript, sehingga nama kelas harus ditulis secara utuh dan tidak boleh digabung secara dinamis (string concatenation).<br>
