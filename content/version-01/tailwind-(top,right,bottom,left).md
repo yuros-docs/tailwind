@@ -139,15 +139,32 @@ Pada layar kecil kotak berada di kiri atas. Pada layar medium ke atas, kotak ber
 
 ## Security and Privacy
 
-Pengaturan posisi seperti `top`, `right`, `bottom`, dan `left` tidak berhubungan langsung dengan keamanan data pengguna. Namun, posisi elemen tetap perlu diperhatikan agar tidak menutupi informasi penting, seperti pemberitahuan atau tombol yang harus digunakan pengguna.
+| Aspek | Risiko | Langkah Pencegahan |
+| --- | --- | --- |
+| Informasi penting | Elemen berposisi menutupi pemberitahuan atau tombol | Uji pada layar kecil |
+| Data pribadi | Elemen `fixed` terus menampilkan data di layar | Hindari menaruh data pribadi di elemen tersebut |
+| Data tersembunyi | Elemen di luar layar tetap dapat diperiksa | Jangan gunakan posisi untuk menyembunyikan data |
 
 ## Technical Summary
 
 Materi ini membahas cara mengatur posisi elemen menggunakan utility class Tailwind CSS. Pengaturan ini bisa membantu menempatkan elemen sesuai kebutuhan tampilan halaman.
 
+## Spesifications
+
+| Spesifikasi | Keterangan |
+| --- | --- |
+| Properti CSS | `top`, `right`, `bottom`, `left`, `inset` |
+| Syarat | Elemen memiliki utility posisi, misalnya `absolute` |
+| Nilai negatif | Diawali tanda hubung, misalnya `-top-4` |
+| Responsif | Awalan breakpoint, misalnya `md:top-8` |
+
 ## Compability
 
-Utility ini digunakan bersama HTML dan Tailwind CSS. Pengaturan posisi juga dapat dikombinasikan dengan Flexbox, Grid, dan utility responsive Tailwind agar tampilan bisa menyesuaikan ukuran layar.
+| Teknologi | Dukungan | Keterangan |
+| --- | --- | --- |
+| Tailwind CSS v2 | Didukung | Acuan dokumentasi ini |
+| Tailwind CSS v3 dan v4 | Sebagian berbeda | Contoh posisi tetap berlaku; konfigurasi berbeda |
+| HTML | Didukung | Ditulis pada atribut `class` |
 
 
 ## Reference
