@@ -1,0 +1,171 @@
+date: 2026-12-24T09:00:00+07:00
+title: "Tailwind CSS Transition"
+group: "Tailwind CSS"
+sorts: 7
+terms: "programming"
+owner: An Nissa Aulia Hidayat
+description: "Mengatur properti, durasi, dan timing function transisi di Tailwind CSS v2"
+
+General
+
+Materi ini membahas kelas transisi pada Tailwind CSS v2.
+
+Attribute
+
+Bahasa dokumen: Indonesia. Tingkat: pemula. Topik: Tailwind CSS Transition.
+
+Example
+
+Transition Property
+
+Sumber: https://v2.tailwindcss.com/docs/transition-property
+
+Menentukan properti mana yang dianimasikan saat berubah.
+
+Contoh 1 — transition
+
+<button class="transition hover:bg-blue-800 bg-blue-600 text-white p-3">
+  Warna
+</button>
+
+Penjelasan: Transisi untuk properti yang umum.
+
+Contoh 2 — transition-colors
+
+<button class="transition-colors hover:bg-red-600 bg-blue-600 text-white p-3">
+  Warna
+</button>
+
+Penjelasan: Hanya warna yang ditransisikan.
+
+Contoh 3 — transition-opacity
+
+<button class="transition-opacity hover:opacity-50 bg-blue-600 text-white p-3">
+  Pudar
+</button>
+
+Penjelasan: Transparansi berubah halus.
+
+Contoh 4 — transition-transform
+
+<button class="transition-transform transform hover:scale-110 bg-blue-600 text-white p-3">
+  Besar
+</button>
+
+Penjelasan: Pada v2, scale memerlukan kelas transform.
+
+Contoh 5 — transition-none
+
+<button class="transition-none hover:bg-blue-800 bg-blue-600 text-white p-3">
+  Instan
+</button>
+
+Penjelasan: Perubahan terjadi tanpa animasi.
+
+Transition Duration
+
+Sumber: https://v2.tailwindcss.com/docs/transition-duration
+
+Menentukan lama transisi dalam milidetik.
+
+Contoh 1 — duration-75
+
+<button class="transition duration-75 hover:bg-blue-800 bg-blue-600 text-white p-3">
+  75 ms
+</button>
+
+Penjelasan: Transisi berlangsung 75 milidetik.
+
+Contoh 2 — duration-150
+
+<button class="transition duration-150 hover:bg-blue-800 bg-blue-600 text-white p-3">
+  150 ms
+</button>
+
+Penjelasan: Transisi berlangsung 150 milidetik.
+
+Contoh 3 — duration-300
+
+<button class="transition duration-300 hover:bg-blue-800 bg-blue-600 text-white p-3">
+  300 ms
+</button>
+
+Penjelasan: Transisi berlangsung 300 milidetik.
+
+Contoh 4 — duration-500
+
+<button class="transition duration-500 hover:bg-blue-800 bg-blue-600 text-white p-3">
+  500 ms
+</button>
+
+Penjelasan: Transisi berlangsung 500 milidetik.
+
+Contoh 5 — duration-1000
+
+<button class="transition duration-1000 hover:bg-blue-800 bg-blue-600 text-white p-3">
+  1000 ms
+</button>
+
+Penjelasan: Transisi berlangsung 1000 milidetik.
+
+Transition Timing Function
+
+Sumber: https://v2.tailwindcss.com/docs/transition-timing-function
+
+Mengatur pola percepatan transisi.
+
+Contoh 1 — ease-linear
+
+<button class="transition duration-500 ease-linear transform hover:scale-110 bg-blue-600 text-white p-3">
+  ease-linear
+</button>
+
+Penjelasan: Kecepatan tetap.
+
+Contoh 2 — ease-in
+
+<button class="transition duration-500 ease-in transform hover:scale-110 bg-blue-600 text-white p-3">
+  ease-in
+</button>
+
+Penjelasan: Lambat di awal.
+
+Contoh 3 — ease-out
+
+<button class="transition duration-500 ease-out transform hover:scale-110 bg-blue-600 text-white p-3">
+  ease-out
+</button>
+
+Penjelasan: Lambat di akhir.
+
+Contoh 4 — ease-in-out
+
+<button class="transition duration-500 ease-in-out transform hover:scale-110 bg-blue-600 text-white p-3">
+  ease-in-out
+</button>
+
+Penjelasan: Lambat di awal dan akhir.
+
+Security and Privacy
+
+Gunakan motion-reduce:transition-none bagi pengguna yang sensitif terhadap gerakan.
+
+Technical Summary
+
+Kelas transition, duration, dan ease mengatur animasi perubahan.
+
+Spesifications
+
+Tailwind CSS v2 dan browser.
+
+Compability
+
+Mendukung browser modern.
+
+Reference
+
+• https://v2.tailwindcss.com/docs/transition-property
+• https://v2.tailwindcss.com/docs/transition-duration
+• https://v2.tailwindcss.com/docs/transition-timing-function
+
+
