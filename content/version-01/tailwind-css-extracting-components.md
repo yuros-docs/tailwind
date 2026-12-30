@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: tailwind-css-extracting-components
 group: tailwind
 sorts: 19
