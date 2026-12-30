@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: "Tailwind Opacity"
-group: "Tailwind"
+title: "tailwind opacity"
+group: "tailwind"
 sorts: 2
-terms: "programing"
+terms: "styling"
 owner: Laras Kinanthi Annanto
-description: "Mengatur transparansi elemen Tailwind CSS"
+description: "mengatur transparansi elemen Tailwind CSS"
 ---
 
 ## General
@@ -131,7 +131,11 @@ Class `opacity-*` mengatur properti CSS `opacity` dengan nilai dari 0 sampai 1.
 Berdasarkan properti CSS `opacity`, diatur lewat `theme.opacity` di `tailwind.config.js.`
 
 ## Compability
-Tailwind CSS versi 2
+| Dipakai di | Bisa atau nggak |
+| --- | --- |
+| Tailwind CSS versi 2 | Bisa |
+| Elemen HTML (`<div>`) | Bisa |
+| Uk. layar tertentu | bisa, pakai awalan seperti `md:` |
 
 ## Reference
 - ref 1 : Tailwind CSS. (n.d.). *Opacity*. https://v2.tailwindcss.com/docs/opacity
