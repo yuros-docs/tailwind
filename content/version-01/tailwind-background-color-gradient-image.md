@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Tailwind: Background Color, Gradient & Image"
 group: "Tahap 6: Tipografi & Warna"
 sorts: 7
-terms: programing
+terms: framework
 owner: Selly Chandra Kirana
 description: Ringkasan dan contoh utilitas background color, gradient, serta background image di Tailwind CSS v2.
 ---
