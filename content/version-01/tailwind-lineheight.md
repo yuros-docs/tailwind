@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "Line Height (Leading)"
 group: "Tailwind"
 sorts: 2
-terms: "programming"
+terms: "framework"
 owner: Mutiara Firsty Medinna
 description: "Penjelasan dan contoh leading pada Tailwind CSS v2"
 ---
@@ -28,8 +28,8 @@ description: "Penjelasan dan contoh leading pada Tailwind CSS v2"
 | leading-8	| line-height: 2rem |
 | leading-9 | line-height: 2.25rem |
 | leading-10 | line-height: 2.5rem |
-## Example
 
+## Example
 ### Line Height (Leading)
 #### Code Snipet 1: Jarak baris rapat
 ```
