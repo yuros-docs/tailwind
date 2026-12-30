@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Tailwind Justify Content"
 group: "Tailwind"
 sorts: 1
-terms: "programing"
+terms: "framework"
 owner: "Salsabila Lutfiyah Azizah (1251170094, Kelas 3C)"
 description: "Transliterasi dan 5 contoh penggunaan utilitas justify-content pada Tailwind CSS."
 ---
@@ -62,4 +62,4 @@ Memetakan langsung ke properti CSS `justify-content` pada kontainer flex/grid un
 | `justify-evenly` | Didukung | Didukung | Semua browser modern |
 
 ## Reference
-Justify Content—Tailwind CSS. Diambil 26 Desember 2026, dari https://tailwindcss.com/docs/justify-content
+Justify Content—Tailwind CSS. (t.t.). Diambil 26 Desember 2026, dari https://tailwindcss.com/docs/justify-content
