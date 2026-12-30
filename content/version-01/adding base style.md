@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: Tailwind CSS Adding Base Styles
 group: Tailwind CSS
 sorts: 12
-terms: programing
+terms: framework
 owner: Aliffia Fitri Syaqillah
 description: Menambahkan base styles pada Tailwind CSS v2
 ---
