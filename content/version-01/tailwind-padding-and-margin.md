@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-24T09:00:00+07:00.
 title: "Tailwind CSS Spacing (Padding and Margin)"
 group: "Tailwind"
-sorts: 64 and 65
-terms: "programing"
+sorts: 70
+terms: "Responsive Design"
 owner: Mutia Irzaini Rahma
 description: "Penggunaan utility padding dan margin pada Tailwind CSS v2"
 ---
