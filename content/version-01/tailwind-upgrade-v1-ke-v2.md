@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28T21:00:00+0700 
-Title: "TAILWIND Upgrade v1 ke v2"
-Group: "TAILWIND"
-Sorts: 3
-Terms: "Programming" 
-Owner: Aulia Hersyafira Harahap
-Description: "Penjelasan singkat mengenai panduan upgrade dari versi 1.0 ke versi 2.0" 
+date: 2026-12-28T21:00:00+0700 
+title: "TAILWIND Upgrade v1 ke v2"
+group: "TAILWIND"
+sorts: 3
+terms: "Programming" 
+owner: Aulia Hersyafira Harahap
+description: "Penjelasan singkat mengenai panduan upgrade dari versi 1.0 ke versi 2.0" 
 ---
 
 ## General
