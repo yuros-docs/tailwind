@@ -1,7 +1,7 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "Grid Template Columns & Column Span"
-group: 3C
+group: Tailwind
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
