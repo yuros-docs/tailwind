@@ -2,7 +2,7 @@
 date: 2026-12-27T15:00:00+07:00
 title: "Tailwind Overflow dan Visibility"
 group: "Tailwind"
-sorts: 10 (Layout)
+sorts: 10 & 14 (Layout)
 terms: "programing"
 owner: Refa Medina
 description: "Dokumentasi 5 contoh Tailwind Overflow dan Visibility"
