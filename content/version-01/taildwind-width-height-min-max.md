@@ -41,7 +41,7 @@ Class dengan awalan `h-` digunakan untuk menentukan tinggi elemen.
 ```
 Class responsif juga dapat digunakan, seperti `h-24 md:h-48`, agar tinggi berubah sesuai ukuran layar.
 
-## Min-Width (Lebar Minimum)
+### Min-Width (Lebar Minimum)
 `min-w-` menentukan batas lebar terkecil yang diperbolehkan untuk suatu elemen.
 - `min-w-0` berarti `min-width: 0`.
 - `min-w-full` berarti `min-width: 100%`.
@@ -160,21 +160,21 @@ Class `w-` dan `h-` mengatur ukuran elemen. Class `min-w-`, `max-w-`, `min-h-`, 
 - Nilai persentase pada tinggi membutuhkan konteks tinggi induk yang sesuai.
 - Skala dan breakpoint dapat diubah dalam konfigurasi Tailwind CSS v2.
 
-## Compatibility
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | HTML | Utility class dipasang melalui atribut `class` pada elemen HTML. |
 | CSS | Class Tailwind menghasilkan properti CSS seperti `width`, `height`, dan `max-width`.
 
 ## Reference
-Tailwind Labs. (n.d.). *Height*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/height
+Tailwind Labs. (n.d.). *Height*. Retrieved December 28, 2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/height
 
-Tailwind Labs. (n.d.). *Max-height*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/max-height
+Tailwind Labs. (n.d.). *Max-height*. Retrieved December 28, 2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/max-height
 
-Tailwind Labs. (n.d.). *Max-width*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/max-width
+Tailwind Labs. (n.d.). *Max-width*. Retrieved December 28, 2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/max-width
 
-Tailwind Labs. (n.d.). *Min-height*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-height
+Tailwind Labs. (n.d.). *Min-height*. Retrieved December 28, 2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-height
 
-Tailwind Labs. (n.d.). *Min-width*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-width
+Tailwind Labs. (n.d.). *Min-width*. Retrieved December 28, 2026 from Tailwind CSS v2. https://v2.tailwindcss.com/docs/min-width
 
 Tailwind Labs. (n.d.). *Width*. Retrieved December 28,2026, from Tailwind CSS v2. https://v2.tailwindcss.com/docs/width
