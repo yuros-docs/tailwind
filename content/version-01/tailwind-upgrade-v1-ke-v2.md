@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T21:00:00+0700 
+date: 2026-12-28T21:00:00+07:00 
 title: "TAILWIND Upgrade v1 ke v2"
 group: "TAILWIND"
 sorts: 3
-terms: "Programming" 
+terms: "framework" 
 owner: Aulia Hersyafira Harahap
 description: "Penjelasan singkat mengenai panduan upgrade dari versi 1.0 ke versi 2.0" 
 ---
@@ -75,7 +75,7 @@ Saat upgrade Tailwind CSS, paket yang dipasang lewat npm sebaiknya diperiksa den
 ## Technical Summary
 Apabila telah melakukan upgrade, palet warna bawaan akan berubah cukup banyak. Website yang memakai warna bawaan v1 sebaiknya menuliskan kembali palet lamanya di konfigurasi. Selain itu, setiap utility ukuran font kini membawa line-height bawaan. Kemudian terdapat  breakpoint baru 2x1 yang mempengaruhi class container. Konfigurasi di dalam extend juga kini digabung secara mendalam. Terdapat opsi future dan experimental perlu dihapus. PurgeCSS naik ke 3.0, sehingga opsi wihtelist menjadi safelist.
 
-## Specifications
+## Spesifications
 Spesifikasi pada upgrade ke Tailwind CSS v2.0 membutuhkan Tailwind CSS versi 2.x, PostCSS 8, dan Node.js versi 12.13.0 atau lebih baru. Selain itu, autoprefixer perlu dipasang bersama PostCSS. Bagi proyek yang belum bisa memakai PostCSS 8, Tailwind menyediakan build kompatibilitas untuk PostCSS 7.
 
 ## Compability
