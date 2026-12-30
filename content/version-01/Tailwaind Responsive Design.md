@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: TAILWIND CSS RESPONSIVE DESIGN
 group: Tailwind CSS
 sorts: 1
-terms: Responsive Design
+terms: framework
 owner: Fiona Ardelia Syafa
 description: Dokumentasi mengenai penggunaan Responsive Design pada Tailwind CSS untuk mengatur tampilan website berdasarkan ukuran layar menggunakan breakpoint.
 ---
@@ -11,9 +11,10 @@ description: Dokumentasi mengenai penggunaan Responsive Design pada Tailwind CSS
 ## General
 
 Responsive Design adalah fitur pada Tailwind CSS yang digunakan untuk membuat tampilan website menyesuaikan ukuran layar perangkat, seperti smartphone, tablet, laptop, dan desktop.
+
 Tailwind CSS menggunakan sistem breakpoint. Breakpoint merupakan batas ukuran layar tertentu yang menentukan kapan suatu utility class mulai diterapkan.
 
-### Breakpoint Bawaan Tailwind CSS
+**Breakpoint Bawaan Tailwind CSS**
 
 | Prefix | Minimum Width | Keterangan |
 |---|---|---|
@@ -27,26 +28,26 @@ Untuk menggunakan breakpoint, nama prefix ditulis sebelum utility class dan dipi
 
 ## Attribute
 
-- `sm`: Mengaktifkan utility pada layar dengan lebar minimal 640px.
-- `md`: Mengaktifkan utility pada layar dengan lebar minimal 768px.
-- `lg`: Mengaktifkan utility pada layar dengan lebar minimal 1024px.
-- `xl`: Mengaktifkan utility pada layar dengan lebar minimal 1280px.
-- `2xl`: Mengaktifkan utility pada layar dengan lebar minimal 1536px.
-- `min-width`: Menentukan batas minimum ukuran layar untuk breakpoint.
-- `:`: Memisahkan prefix breakpoint dengan utility class.
-- `tailwind.config.js`: File konfigurasi untuk mengatur breakpoint sesuai kebutuhan.
-- `screens`: Bagian konfigurasi yang digunakan untuk menentukan ukuran breakpoint.
+- **sm:** Mengaktifkan utility pada layar dengan lebar minimal 640px.
+- **md:** Mengaktifkan utility pada layar dengan lebar minimal 768px.
+- **lg:** Mengaktifkan utility pada layar dengan lebar minimal 1024px.
+- **xl:** Mengaktifkan utility pada layar dengan lebar minimal 1280px.
+- **2xl:** Mengaktifkan utility pada layar dengan lebar minimal 1536px.
+- **min-width:** Menentukan batas minimum ukuran layar untuk breakpoint.
+- **:**:** Memisahkan prefix breakpoint dengan utility class.
+- **tailwind.config.js:** File konfigurasi untuk mengatur breakpoint sesuai kebutuhan.
+- **screens:** Bagian konfigurasi yang digunakan untuk menentukan ukuran breakpoint.
 
 ## Example
 
-### Code Snipet 1
+### Code Snipet 1: 
 **Mengatur lebar gambar**
 
 ```html
 <img class="w-16 md:w-32 lg:w-48" src="gambar.jpg" alt="Contoh gambar">
 ```
 
-### Code Snipet 2
+### Code Snipet 2: 
 **Mengatur tata letak konten**
 
 ```html
@@ -61,8 +62,7 @@ Untuk menggunakan breakpoint, nama prefix ditulis sebelum utility class dan dipi
 </div>
 ```
 
-### Code Snipet 3
-
+### Code Snipet 3: 
 **Mengatur posisi teks untuk mobile dan desktop**
 
 ```html
@@ -72,7 +72,7 @@ Untuk menggunakan breakpoint, nama prefix ditulis sebelum utility class dan dipi
 </div>
 ```
 
-### Code Snipet 4
+### Code Snipet 4: 
 **Mengatur warna berdasarkan breakpoint**
 
 ```html
@@ -81,7 +81,7 @@ Untuk menggunakan breakpoint, nama prefix ditulis sebelum utility class dan dipi
 </div>
 ```
 
-### Code Snipet 5
+### Code Snipet 5: 
 **Mengatur breakpoint sendiri**
 
 ```javascript
@@ -103,9 +103,9 @@ Responsive Design pada Tailwind CSS tidak secara langsung mengatur keamanan data
 
 Pengembang tetap perlu memperhatikan keamanan dan privasi ketika membuat website. Informasi pribadi pengguna tidak boleh hanya disembunyikan melalui pengaturan tampilan responsif karena elemen yang disembunyikan pada halaman masih dapat tersedia dalam kode HTML.
 
-## Specification
+## Specifications
 
-Tidak ditemukan.
+Tidak ditemukan
 
 ## Technical Summary
 
@@ -115,11 +115,13 @@ Tailwind CSS menggunakan pendekatan *mobile first*, yaitu desain dasar dibuat un
 
 ## Compatibility
 
-Responsive Design Tailwind CSS dapat digunakan bersama HTML untuk memberikan utility class pada elemen halaman website. Sistem breakpoint juga memiliki konsep yang serupa dengan media query pada CSS dan pendekatan *mobile first* yang digunakan oleh framework lain seperti Bootstrap.
-
-Tailwind CSS versi 2 menggunakan konfigurasi `tailwind.config.js` untuk menyesuaikan breakpoint.
-
-Penulisan dan pengaturan konfigurasi perlu disesuaikan dengan versi Tailwind CSS yang digunakan.
+| No. | Responsive Design Tailwind CSS |
+|---|---|
+| 1. | Dapat digunakan bersama HTML untuk memberikan utility class pada elemen halaman website. |
+| 2. | Sistem breakpoint memiliki konsep yang serupa dengan media query pada CSS. |
+| 3. | Menggunakan pendekatan *mobile first* yang juga digunakan oleh framework lain seperti Bootstrap. |
+| 4. | Tailwind CSS versi 2 menggunakan konfigurasi `tailwind.config.js` untuk menyesuaikan breakpoint. |
+| 5. | Penulisan dan pengaturan konfigurasi perlu disesuaikan dengan versi Tailwind CSS yang digunakan. |
 
 ## Reference
 
