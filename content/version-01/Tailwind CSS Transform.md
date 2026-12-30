@@ -3,7 +3,7 @@ date: 2026-12-28T20:06:00+07:00
 title: "Tailwind CSS: Transform"
 group: "Tailwind CSS"
 sorts: 148
-terms: "programing"
+terms: "framework"
 owner: Fakhrul Rozi Armadani
 description: "Rangkuman lengkap utilitas Transform pada Tailwind CSS v2 dalam bahasa Indonesia berdasarkan dokumentasi resmi Tailwind CSS."
 ---
