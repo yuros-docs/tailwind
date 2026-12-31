@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Tailwind CSS Position (Static, Relative, Absolute, Fixed, Sticky)"
 group: "Tailwind CSS Layout"
 sorts: 11
-terms: "programing"
+terms: "framework"
 owner: Alif Aswangga Sasikirana Firas
 description: "Dokumentasi transliterasi dan 5 contoh penggunaan utilitas Position pada Tailwind CSS v2 (static, relative, absolute, fixed, sticky)."
 ---
