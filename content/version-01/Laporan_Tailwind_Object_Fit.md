@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: Tailwind, Object Fit
 group: Tailwind
 sorts: 26
-terms: Programing
+terms: Framework
 owner: Muhammad Taqy Asyam 
 description: Dokumentasi Tailwind bagian Object Fit. Berisi fitur-fitur/properti yang dimilikinya serta penjelasan dan juga contoh.
 ---
@@ -44,7 +44,11 @@ Contoh Kode untuk menampilkan konten elemen pada ukuran aslinya dengan mengabaik
 Uncropped Image Data Leak: Utilitas object-cover dan object-none hanya memotong tampilan gambar secara visual di dalam viewport kontainer. File gambar utuh tetap diunduh ke browser klien. Siapa pun yang membuka DevTools atau mengunduh langsung URL gambar tersebut dapat melihat area luar yang tersembunyi (misalnya nomor identitas, latar belakang ruangan pribadi, atau informasi rahasia di tepi foto).
 
 ## Technical Summary
--
+- object-contain : untuk mengubah ukuran konten elemen agar tetap berada di dalam wadahnya
+- object-cover : untuk mengubah ukuran konten elemen agar menutupi wadahnya
+- object-fill : untuk meregangkan konten elemen agar sesuai dengan wadahnya
+- object-none : untuk menampilkan konten elemen pada ukuran aslinya dengan mengabaikan ukuran wadah
+- object-scale-down : untuk menampilkan konten elemen dalam ukuran aslinya, tetapi perkecil ukurannya agar sesuai dengan wadahnya jika perlu
 ## Spesifications
 - Modul Gambar CSS Level 3
   
@@ -55,6 +59,5 @@ Uncropped Image Data Leak: Utilitas object-cover dan object-none hanya memotong 
 | Opera 19 | Didukung | Object-Fit didukung Opera sejak versi tersebut|
   
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
 - Tailwind. (2026). CSS_Object Fit. https://tailwindcss.com/docs/object-fit 
 - MDN Web Docs. (2026). CSS_Object-Fit. https://developer.mozilla.org/ru/docs/Web/CSS/Reference/Properties/object-fit
