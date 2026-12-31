@@ -59,6 +59,5 @@ Uncropped Image Data Leak: Utilitas object-cover dan object-none hanya memotong 
 | Opera 19 | Didukung | Object-Fit didukung Opera sejak versi tersebut|
   
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
 - Tailwind. (2026). CSS_Object Fit. https://tailwindcss.com/docs/object-fit 
 - MDN Web Docs. (2026). CSS_Object-Fit. https://developer.mozilla.org/ru/docs/Web/CSS/Reference/Properties/object-fit
