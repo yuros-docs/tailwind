@@ -22,7 +22,7 @@ Tailwind CSS adalah framework CSS dengan pendekatan utility-first: Anda menyusun
 
 Conain of example of code
 
-###  code snipet 1
+##  code snipet 1
 ```
 <!DOCTYPE html>
 <html lang="id">
@@ -68,7 +68,7 @@ Conain of example of code
 </body>
 </html>
 ```
-###  code snipet 2
+##  code snipet 2
 ```
 Menyusun bar navigasi memakai utility Flexbox agar judul ada di sebelah kiri dan daftar menu ada di sebelah kanan.
 
@@ -84,7 +84,7 @@ Menyusun bar navigasi memakai utility Flexbox agar judul ada di sebelah kiri dan
   </div>
 </nav>
 ```
-###  code snipet 3
+##  code snipet 3
 ```
 Membuat dua variasi alert (sukses dan peringatan) cukup dengan mengganti utility warna dari `green` ke `yellow`.
 
@@ -111,7 +111,7 @@ Membuat dua variasi alert (sukses dan peringatan) cukup dengan mengganti utility
   </span>
 </div>
 ```
-###  code snipet 4
+##  code snipet 4
 
 Contoh tata letak *mobile-first*: di layar sempit susunannya vertikal, lalu saat lebar layar mencapai `sm` (`>= 640px`) otomatis berubah jadi menyamping horizontal.
 
@@ -131,7 +131,7 @@ Contoh tata letak *mobile-first*: di layar sempit susunannya vertikal, lalu saat
   </div>
 </div>
 ```
-###  code snipet 5
+##  code snipet 5
 
 Kartu notifikasi dengan ikon, judul, pesan, sudut membulat, dan bayangan tanpa menulis CSS kustom.
 
@@ -165,6 +165,4 @@ Tailwind CSS memakai CSS untuk gaya dan HTML untuk memasang utility class, mener
 Tailwind CSS dapat digunakan bersama berbagai teknologi pengembangan web. Namun, kompatibilitasnya perlu memperhatikan versi lainnya seperti Tailwind CSS, browser, dan teknologi yang digunakan dalam proses pengembangan.
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
 - [Utility-First Fundamentals (Tailwind CSS v2)](https://v2.tailwindcss.com/docs/utility-first)
