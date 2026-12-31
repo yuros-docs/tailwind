@@ -1,9 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: Flex Grow
 group: "Tailwind CSS"
 sorts: 7
-terms: "programing"
+terms: CSS
 owner: Nabila Zahra
 description: "Dokumentasi penggunaan utilitas Flex Grow di Tailwind CSS untuk mengatur apakah item boleh membesar mengisi ruang kosong."
 ---
