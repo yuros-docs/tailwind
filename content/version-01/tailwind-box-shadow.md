@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "tailwind box shadow"
 group: "tailwind"
 sorts: 1
-terms: "programming"
+terms: "styling"
 owner: Laras Kinanthi Annanto
 description: "mengatur bayangan kotak elemen dengan Tailwind CSS"
 ---
@@ -100,6 +100,7 @@ Kalau tidak dipakai, class bayangan bisa dimatikan dengan mengatur `boxShadow` m
 bayangan kecil
 ```html
 <div class="shadow-sm">Buku</div>
+```
 ###  code snipet 2
 bayangan sedang
 ```html
@@ -131,7 +132,11 @@ Class `shadow-*` mengisi variabel `00tw-shadow`, lalu terapkan lewat properti CS
 Berdasarkan properti CSS `box-shadow`, di atur lewat `theme.boxShadow` di `tailwind.config.js.`.
 
 ## Compability
-Tailwind CSS versi 2
+| Teknologi | Dukungan |
+| --- | --- |
+| Tailwind CSS | Versi 2 |
+| Properti CSS | `box-shadow` |
+| Browser | Chrome, Firefox, Safari, dan Edge modern |
 
 ## Reference
 - ref 1: Tailwind CSS. (n.d.). *Box shadow*. https://v2.tailwindcss.com/docs/box-shadow
