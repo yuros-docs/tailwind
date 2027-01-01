@@ -9,7 +9,6 @@ description: Dokumentasi mengenai penggunaan Responsive Design pada Tailwind CSS
 ---
 
 ## General
-
 Responsive Design adalah fitur pada Tailwind CSS yang digunakan untuk membuat tampilan website menyesuaikan ukuran layar perangkat, seperti smartphone, tablet, laptop, dan desktop.
 
 Tailwind CSS menggunakan sistem breakpoint. Breakpoint merupakan batas ukuran layar tertentu yang menentukan kapan suatu utility class mulai diterapkan.
@@ -27,7 +26,6 @@ Tailwind CSS menggunakan sistem breakpoint. Breakpoint merupakan batas ukuran la
 Untuk menggunakan breakpoint, nama prefix ditulis sebelum utility class dan dipisahkan dengan tanda titik dua (`:`). Contohnya, `md:text-center` berarti teks akan berada di tengah ketika ukuran layar mencapai minimal 768px.
 
 ## Attribute
-
 - **sm:** Mengaktifkan utility pada layar dengan lebar minimal 640px.
 - **md:** Mengaktifkan utility pada layar dengan lebar minimal 768px.
 - **lg:** Mengaktifkan utility pada layar dengan lebar minimal 1024px.
@@ -39,7 +37,6 @@ Untuk menggunakan breakpoint, nama prefix ditulis sebelum utility class dan dipi
 - **screens:** Bagian konfigurasi yang digunakan untuk menentukan ukuran breakpoint.
 
 ## Example
-
 ### Code Snipet 1: 
 **Mengatur lebar gambar**
 
@@ -98,23 +95,19 @@ module.exports = {
 ```
 
 ## Security and Privacy
-
 Responsive Design pada Tailwind CSS tidak secara langsung mengatur keamanan data atau privasi pengguna. Fitur ini lebih berfokus pada penyesuaian tampilan website berdasarkan ukuran layar.
 
 Pengembang tetap perlu memperhatikan keamanan dan privasi ketika membuat website. Informasi pribadi pengguna tidak boleh hanya disembunyikan melalui pengaturan tampilan responsif karena elemen yang disembunyikan pada halaman masih dapat tersedia dalam kode HTML.
 
 ## Specifications
-
 Tidak ditemukan
 
 ## Technical Summary
-
 Responsive Design bekerja menggunakan breakpoint untuk menentukan kapan suatu utility class diterapkan.
 
 Tailwind CSS menggunakan pendekatan *mobile first*, yaitu desain dasar dibuat untuk layar kecil terlebih dahulu, kemudian disesuaikan untuk layar yang lebih besar.
 
 ## Compatibility
-
 | No. | Responsive Design Tailwind CSS |
 |---|---|
 | 1. | Dapat digunakan bersama HTML untuk memberikan utility class pada elemen halaman website. |
@@ -124,5 +117,4 @@ Tailwind CSS menggunakan pendekatan *mobile first*, yaitu desain dasar dibuat un
 | 5. | Penulisan dan pengaturan konfigurasi perlu disesuaikan dengan versi Tailwind CSS yang digunakan. |
 
 ## Reference
-
 Tailwind Labs. (n.d.). *Responsive design*. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/responsive-design#customizing-breakpoints
