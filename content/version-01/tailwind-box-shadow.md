@@ -100,6 +100,7 @@ Kalau tidak dipakai, class bayangan bisa dimatikan dengan mengatur `boxShadow` m
 bayangan kecil
 ```html
 <div class="shadow-sm">Buku</div>
+```
 ###  code snipet 2
 bayangan sedang
 ```html
